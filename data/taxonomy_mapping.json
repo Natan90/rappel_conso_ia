@@ -1,0 +1,1230 @@
+{
+  "mappings": {
+    "additifs et arômes dépassement des seuils de sécurité": [
+      "contaminant_chimique"
+    ],
+    "additifs et arômes dépassement des seuils de sécurité|autre risque": [
+      "contaminant_chimique"
+    ],
+    "additifs et arômes dépassement des seuils de sécurité|dépassement des limites autorisées de pesticides": [
+      "contaminant_chimique"
+    ],
+    "additifs et arômes dépassement des seuils de sécurité|produits phytosanitaires non autorisés": [
+      "contaminant_chimique"
+    ],
+    "additifs et arômes dépassement des seuils de sécurité|présence de substance interdite": [
+      "contaminant_chimique"
+    ],
+    "additifs et arômes dépassement des seuils de sécurité|substances allergisantes non déclarées": [
+      "allergene_non_declare",
+      "contaminant_chimique"
+    ],
+    "additifs et arômes non autorisés": [
+      "contaminant_chimique"
+    ],
+    "additifs et arômes non autorisés|additifs et arômes dépassement des seuils de sécurité": [
+      "contaminant_chimique"
+    ],
+    "additifs et arômes non autorisés|autre risque": [
+      "contaminant_chimique"
+    ],
+    "additifs et arômes non autorisés|autres contaminants chimiques": [
+      "contaminant_chimique"
+    ],
+    "additifs et arômes non autorisés|risque chimique": [
+      "contaminant_chimique"
+    ],
+    "additifs et arômes non autorisés|substances allergisantes non déclarées": [
+      "allergene_non_declare",
+      "contaminant_chimique"
+    ],
+    "additifs et arômes non autorisés|substances interdites (au sens du règlement ue 37/2010)": [
+      "contaminant_chimique"
+    ],
+    "aflatoxines": [
+      "contamination_microbiologique"
+    ],
+    "aflatoxines|autre risque": [
+      "contamination_microbiologique"
+    ],
+    "aflatoxines|autres contaminants chimiques": [
+      "contamination_microbiologique",
+      "contaminant_chimique"
+    ],
+    "aflatoxines|dépassement de seuils de sécurité|modifications organoleptiques|autre risque": [
+      "contamination_microbiologique",
+      "contaminant_chimique",
+      "defaut_fabrication"
+    ],
+    "aflatoxines|dépassement des limites autorisées de pesticides": [
+      "contamination_microbiologique",
+      "contaminant_chimique"
+    ],
+    "anomalie d'étiquetage": [
+      "anomalie_etiquetage",
+      "defaut_fabrication"
+    ],
+    "anomalie d'étiquetage|autre risque": [
+      "anomalie_etiquetage",
+      "defaut_fabrication"
+    ],
+    "anomalie d'étiquetage|autre risque|risque environnemental": [
+      "anomalie_etiquetage",
+      "defaut_fabrication"
+    ],
+    "anomalie d'étiquetage|blessures|risque chimique": [
+      "contaminant_chimique",
+      "anomalie_etiquetage",
+      "risque_physique",
+      "defaut_fabrication"
+    ],
+    "anomalie d'étiquetage|défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement": [
+      "anomalie_etiquetage",
+      "defaut_fabrication"
+    ],
+    "anomalie d'étiquetage|défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement|autre risque": [
+      "anomalie_etiquetage",
+      "defaut_fabrication"
+    ],
+    "anomalie d'étiquetage|modifications organoleptiques": [
+      "anomalie_etiquetage",
+      "defaut_fabrication"
+    ],
+    "arrêt respiratoire": [
+      "etouffement_asphyxie"
+    ],
+    "arrêt respiratoire|blessures": [
+      "risque_physique",
+      "etouffement_asphyxie"
+    ],
+    "arrêt respiratoire|blessures|dommages internes": [
+      "risque_physique",
+      "etouffement_asphyxie"
+    ],
+    "arrêt respiratoire|choc électrique": [
+      "risque_physique",
+      "etouffement_asphyxie",
+      "incendie_electrique_brulure"
+    ],
+    "arrêt respiratoire|choc électrique|dommages internes": [
+      "risque_physique",
+      "etouffement_asphyxie",
+      "incendie_electrique_brulure"
+    ],
+    "arrêt respiratoire|dommages internes": [
+      "risque_physique",
+      "etouffement_asphyxie"
+    ],
+    "arrêt respiratoire|dommages internes|intoxication": [
+      "contaminant_chimique",
+      "risque_physique",
+      "etouffement_asphyxie"
+    ],
+    "arrêt respiratoire|incendie": [
+      "etouffement_asphyxie",
+      "incendie_electrique_brulure"
+    ],
+    "arrêt respiratoire|intoxication": [
+      "contaminant_chimique",
+      "etouffement_asphyxie"
+    ],
+    "arrêt respiratoire|intoxication|risque environnemental": [
+      "contaminant_chimique",
+      "etouffement_asphyxie"
+    ],
+    "asphyxie": [
+      "etouffement_asphyxie"
+    ],
+    "asphyxie |risque chimique": [
+      "contaminant_chimique",
+      "etouffement_asphyxie"
+    ],
+    "asphyxie |étouffement|risque chimique": [
+      "contaminant_chimique",
+      "etouffement_asphyxie"
+    ],
+    "asphyxie |étouffement|suffocation": [
+      "etouffement_asphyxie"
+    ],
+    "asphyxie |étouffement|suffocation|brûlures": [
+      "etouffement_asphyxie",
+      "incendie_electrique_brulure"
+    ],
+    "autre risque": [
+      "autre_indetermine"
+    ],
+    "autre risque|dommages internes": [
+      "risque_physique"
+    ],
+    "autre risque|intoxication": [
+      "contaminant_chimique"
+    ],
+    "autre risque|risque chimique": [
+      "contaminant_chimique"
+    ],
+    "autre risque|risque microbiologique": [
+      "contamination_microbiologique"
+    ],
+    "autre risque|étouffement": [
+      "etouffement_asphyxie"
+    ],
+    "autres contaminants biologiques": [
+      "contamination_microbiologique"
+    ],
+    "autres contaminants biologiques|anomalie d'étiquetage": [
+      "contamination_microbiologique",
+      "anomalie_etiquetage",
+      "defaut_fabrication"
+    ],
+    "autres contaminants biologiques|anomalie d'étiquetage|autre risque": [
+      "contamination_microbiologique",
+      "anomalie_etiquetage",
+      "defaut_fabrication"
+    ],
+    "autres contaminants biologiques|anomalie d'étiquetage|défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement": [
+      "contamination_microbiologique",
+      "anomalie_etiquetage",
+      "defaut_fabrication"
+    ],
+    "autres contaminants biologiques|autre risque": [
+      "contamination_microbiologique"
+    ],
+    "autres contaminants biologiques|autre risque|risque microbiologique": [
+      "contamination_microbiologique"
+    ],
+    "autres contaminants biologiques|biotoxines marines asp (toxines amnésiantes)": [
+      "contamination_microbiologique"
+    ],
+    "autres contaminants biologiques|défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement": [
+      "contamination_microbiologique",
+      "defaut_fabrication"
+    ],
+    "autres contaminants biologiques|dépassement des limites autorisées de pesticides": [
+      "contamination_microbiologique",
+      "contaminant_chimique"
+    ],
+    "autres contaminants biologiques|modifications organoleptiques": [
+      "contamination_microbiologique",
+      "defaut_fabrication"
+    ],
+    "autres contaminants biologiques|modifications organoleptiques|autre risque": [
+      "contamination_microbiologique",
+      "defaut_fabrication"
+    ],
+    "autres contaminants biologiques|toxines endogènes : histamine": [
+      "contamination_microbiologique"
+    ],
+    "autres contaminants chimiques": [
+      "contaminant_chimique"
+    ],
+    "autres contaminants chimiques|anomalie d'étiquetage": [
+      "contaminant_chimique",
+      "anomalie_etiquetage",
+      "defaut_fabrication"
+    ],
+    "autres contaminants chimiques|autre risque": [
+      "contaminant_chimique"
+    ],
+    "autres contaminants chimiques|autres contaminants biologiques": [
+      "contamination_microbiologique",
+      "contaminant_chimique"
+    ],
+    "autres contaminants chimiques|blessures": [
+      "contaminant_chimique",
+      "risque_physique"
+    ],
+    "autres contaminants chimiques|clostridium botulinum (agent responsable du botulisme)": [
+      "contamination_microbiologique",
+      "contaminant_chimique"
+    ],
+    "autres contaminants chimiques|clostridium botulinum (agent responsable du botulisme)|autres contaminants biologiques": [
+      "contamination_microbiologique",
+      "contaminant_chimique"
+    ],
+    "autres contaminants chimiques|défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement": [
+      "contaminant_chimique",
+      "defaut_fabrication"
+    ],
+    "autres contaminants chimiques|dépassement de seuils de sécurité": [
+      "contaminant_chimique"
+    ],
+    "autres contaminants chimiques|dépassement de seuils de sécurité|intoxication": [
+      "contaminant_chimique"
+    ],
+    "autres contaminants chimiques|dépassement des limites autorisées de pesticides": [
+      "contaminant_chimique"
+    ],
+    "autres contaminants chimiques|inertes (verre, métal, plastique, papier, textile…)": [
+      "corps_etranger",
+      "contaminant_chimique"
+    ],
+    "autres contaminants chimiques|intoxication": [
+      "contaminant_chimique"
+    ],
+    "autres contaminants chimiques|modifications organoleptiques": [
+      "contaminant_chimique",
+      "defaut_fabrication"
+    ],
+    "autres contaminants chimiques|produits phytosanitaires non autorisés": [
+      "contaminant_chimique"
+    ],
+    "autres contaminants chimiques|risque chimique": [
+      "contaminant_chimique"
+    ],
+    "autres contaminants chimiques|salmonella spp (agent responsable de la salmonellose)": [
+      "contamination_microbiologique",
+      "contaminant_chimique"
+    ],
+    "autres contaminants chimiques|toxines endogènes : histamine": [
+      "contamination_microbiologique",
+      "contaminant_chimique"
+    ],
+    "autres contaminants chimiques|étouffement|suffocation|brûlures": [
+      "contaminant_chimique",
+      "etouffement_asphyxie",
+      "incendie_electrique_brulure"
+    ],
+    "bacillus cereus": [
+      "contamination_microbiologique"
+    ],
+    "bacillus cereus|autres contaminants biologiques": [
+      "contamination_microbiologique"
+    ],
+    "bacillus cereus|clostridium botulinum (agent responsable du botulisme)|clostridium perfringens": [
+      "contamination_microbiologique"
+    ],
+    "bacillus cereus|clostridium perfringens|escherichia coli|staphylococcus aureus (agent responsable d'intoxination staphylococcique)": [
+      "contamination_microbiologique"
+    ],
+    "bacillus cereus|listeria monocytogenes (agent responsable de la listériose)": [
+      "contamination_microbiologique"
+    ],
+    "bacillus cereus|modifications organoleptiques": [
+      "contamination_microbiologique",
+      "defaut_fabrication"
+    ],
+    "bacillus cereus|salmonella spp (agent responsable de la salmonellose)": [
+      "contamination_microbiologique"
+    ],
+    "bacillus cereus|staphylococcus aureus (agent responsable d'intoxination staphylococcique)": [
+      "contamination_microbiologique"
+    ],
+    "biotoxines marines asp (toxines amnésiantes)": [
+      "contamination_microbiologique"
+    ],
+    "biotoxines marines asp (toxines amnésiantes)|biotoxines marines dsp (toxines diarrhéiques)|biotoxines marines psp (toxines paralysantes)": [
+      "contamination_microbiologique"
+    ],
+    "biotoxines marines dsp (toxines diarrhéiques)": [
+      "contamination_microbiologique"
+    ],
+    "biotoxines marines dsp (toxines diarrhéiques)|défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement": [
+      "contamination_microbiologique",
+      "defaut_fabrication"
+    ],
+    "biotoxines marines psp (toxines paralysantes)": [
+      "contamination_microbiologique"
+    ],
+    "blessures": [
+      "risque_physique"
+    ],
+    "blessures|asphyxie": [
+      "risque_physique",
+      "etouffement_asphyxie"
+    ],
+    "blessures|asphyxie |suffocation": [
+      "risque_physique",
+      "etouffement_asphyxie"
+    ],
+    "blessures|asphyxie |étouffement": [
+      "risque_physique",
+      "etouffement_asphyxie"
+    ],
+    "blessures|asphyxie |étouffement|strangulation|coincement": [
+      "risque_physique",
+      "etouffement_asphyxie"
+    ],
+    "blessures|brûlures": [
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "blessures|brûlures|incendie": [
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "blessures|brûlures|risque chimique": [
+      "contaminant_chimique",
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "blessures|choc électrique": [
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "blessures|choc électrique|dommages internes|incendie": [
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "blessures|choc électrique|incendie": [
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "blessures|coupures": [
+      "risque_physique"
+    ],
+    "blessures|coupures|suffocation": [
+      "risque_physique",
+      "etouffement_asphyxie"
+    ],
+    "blessures|coupures|suffocation|coincement": [
+      "risque_physique",
+      "etouffement_asphyxie"
+    ],
+    "blessures|dommage à la vue": [
+      "risque_physique"
+    ],
+    "blessures|dommages internes": [
+      "risque_physique"
+    ],
+    "blessures|dommages internes|intoxication": [
+      "contaminant_chimique",
+      "risque_physique"
+    ],
+    "blessures|dommages à la vue": [
+      "risque_physique"
+    ],
+    "blessures|environnement": [
+      "risque_physique"
+    ],
+    "blessures|etranglement": [
+      "risque_physique",
+      "etouffement_asphyxie"
+    ],
+    "blessures|incendie": [
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "blessures|incendie|asphyxie |brûlures": [
+      "risque_physique",
+      "etouffement_asphyxie",
+      "incendie_electrique_brulure"
+    ],
+    "blessures|incendie|asphyxie |risque chimique|dommage à la vue": [
+      "contaminant_chimique",
+      "risque_physique",
+      "etouffement_asphyxie",
+      "incendie_electrique_brulure"
+    ],
+    "blessures|incendie|environnement": [
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "blessures|incendie|risque environnemental|dommage à la vue": [
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "blessures|intoxication": [
+      "contaminant_chimique",
+      "risque_physique"
+    ],
+    "blessures|risque chimique": [
+      "contaminant_chimique",
+      "risque_physique"
+    ],
+    "blessures|risque environnemental": [
+      "risque_physique"
+    ],
+    "blessures|strangulation": [
+      "risque_physique",
+      "etouffement_asphyxie"
+    ],
+    "blessures|strangulation|coincement": [
+      "risque_physique",
+      "etouffement_asphyxie"
+    ],
+    "blessures|suffocation": [
+      "risque_physique",
+      "etouffement_asphyxie"
+    ],
+    "blessures|sécurité": [
+      "risque_physique"
+    ],
+    "blessures|étouffement": [
+      "risque_physique",
+      "etouffement_asphyxie"
+    ],
+    "blessures|étouffement|brûlures|lésion auditive": [
+      "risque_physique",
+      "etouffement_asphyxie",
+      "incendie_electrique_brulure"
+    ],
+    "blessures|étouffement|etranglement": [
+      "risque_physique",
+      "etouffement_asphyxie"
+    ],
+    "blessures|étouffement|risque chimique": [
+      "contaminant_chimique",
+      "risque_physique",
+      "etouffement_asphyxie"
+    ],
+    "blessures|étouffement|suffocation": [
+      "risque_physique",
+      "etouffement_asphyxie"
+    ],
+    "brucella spp  (agent responsable de la brucellose)": [
+      "contamination_microbiologique"
+    ],
+    "brûlures": [
+      "incendie_electrique_brulure"
+    ],
+    "brûlures|asphyxie": [
+      "etouffement_asphyxie",
+      "incendie_electrique_brulure"
+    ],
+    "brûlures|choc électrique": [
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "brûlures|coincement": [
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "brûlures|coupures": [
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "brûlures|dommage à la vue": [
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "brûlures|incendie": [
+      "incendie_electrique_brulure"
+    ],
+    "brûlures|incendie|choc électrique": [
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "brûlures|risque chimique": [
+      "contaminant_chimique",
+      "incendie_electrique_brulure"
+    ],
+    "brûlures|risque chimique|dommage à la vue": [
+      "contaminant_chimique",
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "brûlures|risque chimique|dommages à la vue": [
+      "contaminant_chimique",
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "brûlures|risque microbiologique": [
+      "contamination_microbiologique",
+      "incendie_electrique_brulure"
+    ],
+    "brûlures|étouffement|risque chimique": [
+      "contaminant_chimique",
+      "etouffement_asphyxie",
+      "incendie_electrique_brulure"
+    ],
+    "campylobacter spp (agent responsable de la campylobactériose)": [
+      "contamination_microbiologique"
+    ],
+    "campylobacter spp (agent responsable de la campylobactériose)|listeria monocytogenes (agent responsable de la listériose)": [
+      "contamination_microbiologique"
+    ],
+    "choc électrique": [
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "choc électrique|brûlures": [
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "choc électrique|brûlures|risque chimique": [
+      "contaminant_chimique",
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "choc électrique|dommages internes": [
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "choc électrique|incendie": [
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "choc électrique|incendie|brûlures": [
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "choc électrique|incendie|risque environnemental": [
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "choc électrique|risque chimique": [
+      "contaminant_chimique",
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "choc électrique|suffocation|strangulation|brûlures": [
+      "risque_physique",
+      "etouffement_asphyxie",
+      "incendie_electrique_brulure"
+    ],
+    "choc électrique|étouffement": [
+      "risque_physique",
+      "etouffement_asphyxie",
+      "incendie_electrique_brulure"
+    ],
+    "clostridium botulinum (agent responsable du botulisme)": [
+      "contamination_microbiologique"
+    ],
+    "clostridium botulinum (agent responsable du botulisme)|autre risque": [
+      "contamination_microbiologique"
+    ],
+    "clostridium botulinum (agent responsable du botulisme)|clostridium perfringens": [
+      "contamination_microbiologique"
+    ],
+    "clostridium botulinum (agent responsable du botulisme)|clostridium perfringens|défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement": [
+      "contamination_microbiologique",
+      "defaut_fabrication"
+    ],
+    "clostridium botulinum (agent responsable du botulisme)|clostridium perfringens|listeria monocytogenes (agent responsable de la listériose)|anomalie d'étiquetage": [
+      "contamination_microbiologique",
+      "anomalie_etiquetage",
+      "defaut_fabrication"
+    ],
+    "clostridium botulinum (agent responsable du botulisme)|défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement": [
+      "contamination_microbiologique",
+      "defaut_fabrication"
+    ],
+    "clostridium botulinum (agent responsable du botulisme)|risque microbiologique": [
+      "contamination_microbiologique"
+    ],
+    "clostridium perfringens": [
+      "contamination_microbiologique"
+    ],
+    "clostridium perfringens|escherichia coli": [
+      "contamination_microbiologique"
+    ],
+    "coincement": [
+      "risque_physique"
+    ],
+    "coincement|risque chimique": [
+      "contaminant_chimique",
+      "risque_physique"
+    ],
+    "coupures": [
+      "risque_physique"
+    ],
+    "datura (alcaloïdes tropaniques)": [
+      "contaminant_chimique"
+    ],
+    "datura (alcaloïdes tropaniques)|anomalie d'étiquetage": [
+      "contaminant_chimique",
+      "anomalie_etiquetage",
+      "defaut_fabrication"
+    ],
+    "datura (alcaloïdes tropaniques)|autre risque": [
+      "contaminant_chimique"
+    ],
+    "dioxines polychlorobiphényles": [
+      "contaminant_chimique"
+    ],
+    "dommage à la vue": [
+      "risque_physique"
+    ],
+    "dommages internes": [
+      "risque_physique"
+    ],
+    "dommages internes|incendie": [
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "dommages internes|incendie|intoxication|risque environnemental": [
+      "contaminant_chimique",
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "dommages internes|intoxication": [
+      "contaminant_chimique",
+      "risque_physique"
+    ],
+    "dommages internes|risque environnemental": [
+      "risque_physique"
+    ],
+    "dommages à la vue": [
+      "risque_physique"
+    ],
+    "défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement": [
+      "defaut_fabrication"
+    ],
+    "défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement|modifications organoleptiques": [
+      "defaut_fabrication"
+    ],
+    "dépassement de seuils de sécurité": [
+      "contaminant_chimique"
+    ],
+    "dépassement de seuils de sécurité|autre risque": [
+      "contaminant_chimique"
+    ],
+    "dépassement de seuils de sécurité|choc électrique|incendie": [
+      "contaminant_chimique",
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "dépassement de seuils de sécurité|dommages internes": [
+      "contaminant_chimique",
+      "risque_physique"
+    ],
+    "dépassement de seuils de sécurité|défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement": [
+      "contaminant_chimique",
+      "defaut_fabrication"
+    ],
+    "dépassement de seuils de sécurité|intoxication": [
+      "contaminant_chimique"
+    ],
+    "dépassement de seuils de sécurité|modifications organoleptiques|autre risque": [
+      "contaminant_chimique",
+      "defaut_fabrication"
+    ],
+    "dépassement de seuils de sécurité|risque chimique": [
+      "contaminant_chimique"
+    ],
+    "dépassement des limites autorisées de pesticides": [
+      "contaminant_chimique"
+    ],
+    "dépassement des limites autorisées de pesticides|autre risque": [
+      "contaminant_chimique"
+    ],
+    "dépassement des limites autorisées de pesticides|intoxication": [
+      "contaminant_chimique"
+    ],
+    "eléments traces métalliques (métaux lourds : plomb, mercure, cadmium...)": [
+      "corps_etranger",
+      "contaminant_chimique"
+    ],
+    "eléments traces métalliques (métaux lourds : plomb, mercure, cadmium...)|autres contaminants chimiques": [
+      "corps_etranger",
+      "contaminant_chimique"
+    ],
+    "eléments traces métalliques (métaux lourds : plomb, mercure, cadmium...)|dépassement de seuils de sécurité": [
+      "corps_etranger",
+      "contaminant_chimique"
+    ],
+    "eléments traces métalliques (métaux lourds : plomb, mercure, cadmium...)|dépassement des limites autorisées de pesticides": [
+      "corps_etranger",
+      "contaminant_chimique"
+    ],
+    "eléments traces métalliques (métaux lourds : plomb, mercure, cadmium...)|intoxication": [
+      "corps_etranger",
+      "contaminant_chimique"
+    ],
+    "environnement": [
+      "autre_indetermine"
+    ],
+    "environnement|risque chimique": [
+      "contaminant_chimique"
+    ],
+    "escherichia coli": [
+      "contamination_microbiologique"
+    ],
+    "escherichia coli shiga toxinogène (stec)": [
+      "contamination_microbiologique"
+    ],
+    "escherichia coli shiga toxinogène (stec)|listeria monocytogenes (agent responsable de la listériose)": [
+      "contamination_microbiologique"
+    ],
+    "escherichia coli shiga toxinogène (stec)|listeria monocytogenes (agent responsable de la listériose)|staphylococcus aureus (agent responsable d'intoxination staphylococcique)": [
+      "contamination_microbiologique"
+    ],
+    "escherichia coli shiga toxinogène (stec)|salmonella spp (agent responsable de la salmonellose)": [
+      "contamination_microbiologique"
+    ],
+    "escherichia coli|autres contaminants biologiques": [
+      "contamination_microbiologique"
+    ],
+    "escherichia coli|escherichia coli shiga toxinogène (stec)|listeria monocytogenes (agent responsable de la listériose)|staphylococcus aureus (agent responsable d'intoxination staphylococcique)": [
+      "contamination_microbiologique"
+    ],
+    "escherichia coli|escherichia coli shiga toxinogène (stec)|pseudomonas|autres contaminants biologiques": [
+      "contamination_microbiologique"
+    ],
+    "escherichia coli|listeria monocytogenes (agent responsable de la listériose)": [
+      "contamination_microbiologique"
+    ],
+    "escherichia coli|listeria monocytogenes (agent responsable de la listériose)|risque microbiologique": [
+      "contamination_microbiologique"
+    ],
+    "escherichia coli|salmonella spp (agent responsable de la salmonellose)": [
+      "contamination_microbiologique"
+    ],
+    "escherichia coli|staphylococcus aureus (agent responsable d'intoxination staphylococcique)": [
+      "contamination_microbiologique"
+    ],
+    "etranglement": [
+      "etouffement_asphyxie"
+    ],
+    "hydrocarbures aromatiques polycycliques": [
+      "contaminant_chimique"
+    ],
+    "hydrocarbures aromatiques polycycliques|dépassement des limites autorisées de pesticides": [
+      "contaminant_chimique"
+    ],
+    "hydrocarbures aromatiques polycycliques|produits phytosanitaires non autorisés": [
+      "contaminant_chimique"
+    ],
+    "incendie": [
+      "incendie_electrique_brulure"
+    ],
+    "incendie|asphyxie": [
+      "etouffement_asphyxie",
+      "incendie_electrique_brulure"
+    ],
+    "incendie|brûlures": [
+      "incendie_electrique_brulure"
+    ],
+    "incendie|choc électrique": [
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "incendie|environnement": [
+      "incendie_electrique_brulure"
+    ],
+    "incendie|intoxication": [
+      "contaminant_chimique",
+      "incendie_electrique_brulure"
+    ],
+    "incendie|intoxication|risque environnemental": [
+      "contaminant_chimique",
+      "incendie_electrique_brulure"
+    ],
+    "incendie|risque chimique": [
+      "contaminant_chimique",
+      "incendie_electrique_brulure"
+    ],
+    "incendie|risque chimique|dommage à la vue": [
+      "contaminant_chimique",
+      "risque_physique",
+      "incendie_electrique_brulure"
+    ],
+    "incendie|risque environnemental": [
+      "incendie_electrique_brulure"
+    ],
+    "incendie|risque environnemental|risque chimique": [
+      "contaminant_chimique",
+      "incendie_electrique_brulure"
+    ],
+    "incendie|étouffement": [
+      "etouffement_asphyxie",
+      "incendie_electrique_brulure"
+    ],
+    "inertes (verre, métal, plastique, papier, textile…)": [
+      "corps_etranger"
+    ],
+    "inertes (verre, métal, plastique, papier, textile…)|anomalie d'étiquetage": [
+      "corps_etranger",
+      "anomalie_etiquetage",
+      "defaut_fabrication"
+    ],
+    "inertes (verre, métal, plastique, papier, textile…)|blessures": [
+      "corps_etranger",
+      "risque_physique"
+    ],
+    "inertes (verre, métal, plastique, papier, textile…)|dommages internes": [
+      "corps_etranger",
+      "risque_physique"
+    ],
+    "inertes (verre, métal, plastique, papier, textile…)|dépassement des limites autorisées de pesticides": [
+      "corps_etranger",
+      "contaminant_chimique"
+    ],
+    "inertes (verre, métal, plastique, papier, textile…)|non inertes (insectes larves etc)": [
+      "corps_etranger"
+    ],
+    "intoxication": [
+      "contaminant_chimique"
+    ],
+    "intoxication|risque environnemental": [
+      "contaminant_chimique"
+    ],
+    "listeria monocytogenes (agent responsable de la listériose)": [
+      "contamination_microbiologique"
+    ],
+    "listeria monocytogenes (agent responsable de la listériose)|anomalie d'étiquetage": [
+      "contamination_microbiologique",
+      "anomalie_etiquetage",
+      "defaut_fabrication"
+    ],
+    "listeria monocytogenes (agent responsable de la listériose)|autre risque": [
+      "contamination_microbiologique"
+    ],
+    "listeria monocytogenes (agent responsable de la listériose)|autre risque|intoxication": [
+      "contamination_microbiologique",
+      "contaminant_chimique"
+    ],
+    "listeria monocytogenes (agent responsable de la listériose)|autres contaminants biologiques": [
+      "contamination_microbiologique"
+    ],
+    "listeria monocytogenes (agent responsable de la listériose)|intoxication": [
+      "contamination_microbiologique",
+      "contaminant_chimique"
+    ],
+    "listeria monocytogenes (agent responsable de la listériose)|risque microbiologique": [
+      "contamination_microbiologique"
+    ],
+    "listeria monocytogenes (agent responsable de la listériose)|salmonella spp (agent responsable de la salmonellose)": [
+      "contamination_microbiologique"
+    ],
+    "listeria monocytogenes (agent responsable de la listériose)|salmonella spp (agent responsable de la salmonellose)|autres contaminants biologiques": [
+      "contamination_microbiologique"
+    ],
+    "listeria monocytogenes (agent responsable de la listériose)|salmonella spp (agent responsable de la salmonellose)|modifications organoleptiques": [
+      "contamination_microbiologique",
+      "defaut_fabrication"
+    ],
+    "listeria monocytogenes (agent responsable de la listériose)|staphylococcus aureus (agent responsable d'intoxination staphylococcique)": [
+      "contamination_microbiologique"
+    ],
+    "lésion auditive": [
+      "risque_physique"
+    ],
+    "modifications organoleptiques": [
+      "defaut_fabrication"
+    ],
+    "modifications organoleptiques|autre risque": [
+      "defaut_fabrication"
+    ],
+    "modifications organoleptiques|blessures": [
+      "risque_physique",
+      "defaut_fabrication"
+    ],
+    "modifications organoleptiques|brûlures": [
+      "incendie_electrique_brulure",
+      "defaut_fabrication"
+    ],
+    "non inertes (insectes larves etc)": [
+      "corps_etranger"
+    ],
+    "norovirus": [
+      "contamination_microbiologique"
+    ],
+    "norovirus|autre risque": [
+      "contamination_microbiologique"
+    ],
+    "norovirus|toxines endogènes : histamine": [
+      "contamination_microbiologique"
+    ],
+    "noyade": [
+      "risque_physique"
+    ],
+    "parasites de viandes d'équidés et suidés, porc, sanglier, (ex : trichinella)": [
+      "contamination_microbiologique"
+    ],
+    "parasites des poissons / céphalopodes marins (ex : anisakis, pseudoterranova)": [
+      "contamination_microbiologique"
+    ],
+    "patuline": [
+      "contamination_microbiologique"
+    ],
+    "perturbation électromagnétique": [
+      "risque_physique"
+    ],
+    "produits phytosanitaires non autorisés": [
+      "contaminant_chimique"
+    ],
+    "produits phytosanitaires non autorisés|autre risque": [
+      "contaminant_chimique"
+    ],
+    "produits phytosanitaires non autorisés|dépassement des limites autorisées de pesticides": [
+      "contaminant_chimique"
+    ],
+    "présence de substance interdite": [
+      "contaminant_chimique"
+    ],
+    "présence de substance interdite|anomalie d'étiquetage": [
+      "contaminant_chimique",
+      "anomalie_etiquetage",
+      "defaut_fabrication"
+    ],
+    "présence de substance interdite|autre risque": [
+      "contaminant_chimique"
+    ],
+    "présence de substance interdite|autres contaminants chimiques": [
+      "contaminant_chimique"
+    ],
+    "présence de substance interdite|dommages internes": [
+      "contaminant_chimique",
+      "risque_physique"
+    ],
+    "présence de substance interdite|dépassement des limites autorisées de pesticides": [
+      "contaminant_chimique"
+    ],
+    "présence de substance interdite|produits phytosanitaires non autorisés": [
+      "contaminant_chimique"
+    ],
+    "présence de substance interdite|substances interdites (au sens du règlement ue 37/2010)": [
+      "contaminant_chimique"
+    ],
+    "présence de substance interdite|substances interdites (au sens du règlement ue 37/2010)|dépassement des limites autorisées de pesticides": [
+      "contaminant_chimique"
+    ],
+    "présence ogm": [
+      "autre_indetermine"
+    ],
+    "pseudomonas": [
+      "contamination_microbiologique"
+    ],
+    "pseudomonas|salmonella spp (agent responsable de la salmonellose)": [
+      "contamination_microbiologique"
+    ],
+    "risque chimique": [
+      "contaminant_chimique"
+    ],
+    "risque chimique|dommage à la vue": [
+      "contaminant_chimique",
+      "risque_physique"
+    ],
+    "risque chimique|dommages à la vue": [
+      "contaminant_chimique",
+      "risque_physique"
+    ],
+    "risque environnemental": [
+      "autre_indetermine"
+    ],
+    "risque environnemental|risque chimique": [
+      "contaminant_chimique"
+    ],
+    "risque environnemental|risque microbiologique": [
+      "contamination_microbiologique"
+    ],
+    "risque environnemental|risque microbiologique|risque chimique": [
+      "contamination_microbiologique",
+      "contaminant_chimique"
+    ],
+    "risque environnemental|étouffement": [
+      "etouffement_asphyxie"
+    ],
+    "risque microbiologique": [
+      "contamination_microbiologique"
+    ],
+    "risque microbiologique|risque chimique": [
+      "contamination_microbiologique",
+      "contaminant_chimique"
+    ],
+    "risque sanitaire/autre": [
+      "autre_indetermine"
+    ],
+    "résidus de médicaments vétérinaires": [
+      "contaminant_chimique"
+    ],
+    "résidus de médicaments vétérinaires|inertes (verre, métal, plastique, papier, textile…)": [
+      "corps_etranger",
+      "contaminant_chimique"
+    ],
+    "résidus de médicaments vétérinaires|substances interdites (au sens du règlement ue 37/2010)": [
+      "contaminant_chimique"
+    ],
+    "salmonella spp (agent responsable de la salmonellose)": [
+      "contamination_microbiologique"
+    ],
+    "salmonella spp (agent responsable de la salmonellose)|anomalie d'étiquetage": [
+      "contamination_microbiologique",
+      "anomalie_etiquetage",
+      "defaut_fabrication"
+    ],
+    "salmonella spp (agent responsable de la salmonellose)|autre risque": [
+      "contamination_microbiologique"
+    ],
+    "salmonella spp (agent responsable de la salmonellose)|intoxication": [
+      "contamination_microbiologique",
+      "contaminant_chimique"
+    ],
+    "salmonella spp (agent responsable de la salmonellose)|risque microbiologique": [
+      "contamination_microbiologique"
+    ],
+    "salmonella spp (agent responsable de la salmonellose)|toxines endogènes : histamine": [
+      "contamination_microbiologique"
+    ],
+    "staphylococcus aureus (agent responsable d'intoxination staphylococcique)": [
+      "contamination_microbiologique"
+    ],
+    "strangulation": [
+      "etouffement_asphyxie"
+    ],
+    "strangulation|brûlures": [
+      "etouffement_asphyxie",
+      "incendie_electrique_brulure"
+    ],
+    "strangulation|coincement": [
+      "risque_physique",
+      "etouffement_asphyxie"
+    ],
+    "strangulation|noyade": [
+      "risque_physique",
+      "etouffement_asphyxie"
+    ],
+    "substances allergisantes non déclarées": [
+      "allergene_non_declare"
+    ],
+    "substances allergisantes non déclarées|anomalie d'étiquetage": [
+      "allergene_non_declare",
+      "anomalie_etiquetage",
+      "defaut_fabrication"
+    ],
+    "substances allergisantes non déclarées|autre risque": [
+      "allergene_non_declare"
+    ],
+    "substances allergisantes non déclarées|autres contaminants biologiques|anomalie d'étiquetage": [
+      "contamination_microbiologique",
+      "allergene_non_declare",
+      "anomalie_etiquetage",
+      "defaut_fabrication"
+    ],
+    "substances allergisantes non déclarées|autres contaminants chimiques": [
+      "allergene_non_declare",
+      "contaminant_chimique"
+    ],
+    "substances allergisantes non déclarées|clostridium botulinum (agent responsable du botulisme)": [
+      "contamination_microbiologique",
+      "allergene_non_declare"
+    ],
+    "substances allergisantes non déclarées|incendie": [
+      "allergene_non_declare",
+      "incendie_electrique_brulure"
+    ],
+    "substances allergisantes non déclarées|inertes (verre, métal, plastique, papier, textile…)": [
+      "allergene_non_declare",
+      "corps_etranger"
+    ],
+    "substances allergisantes non déclarées|substances interdites (au sens du règlement ue 37/2010)|blessures": [
+      "allergene_non_declare",
+      "contaminant_chimique",
+      "risque_physique"
+    ],
+    "substances allergisantes non déclarées|toxines endogènes : histamine": [
+      "contamination_microbiologique",
+      "allergene_non_declare"
+    ],
+    "substances interdites (au sens du règlement ue 37/2010)": [
+      "contaminant_chimique"
+    ],
+    "substances interdites (au sens du règlement ue 37/2010)|dépassement des limites autorisées de pesticides": [
+      "contaminant_chimique"
+    ],
+    "suffocation": [
+      "etouffement_asphyxie"
+    ],
+    "suffocation|brûlures": [
+      "etouffement_asphyxie",
+      "incendie_electrique_brulure"
+    ],
+    "suffocation|strangulation": [
+      "etouffement_asphyxie"
+    ],
+    "toxines endogènes : histamine": [
+      "contamination_microbiologique"
+    ],
+    "vibrio parahaemolyticus": [
+      "contamination_microbiologique"
+    ],
+    "vibrio vulnificus": [
+      "contamination_microbiologique"
+    ],
+    "virus de l'hépatite e": [
+      "contamination_microbiologique"
+    ],
+    "étouffement": [
+      "etouffement_asphyxie"
+    ],
+    "étouffement|brûlures": [
+      "etouffement_asphyxie",
+      "incendie_electrique_brulure"
+    ],
+    "étouffement|brûlures|dommage à la vue": [
+      "risque_physique",
+      "etouffement_asphyxie",
+      "incendie_electrique_brulure"
+    ],
+    "étouffement|brûlures|risque chimique": [
+      "contaminant_chimique",
+      "etouffement_asphyxie",
+      "incendie_electrique_brulure"
+    ],
+    "étouffement|choc électrique": [
+      "risque_physique",
+      "etouffement_asphyxie",
+      "incendie_electrique_brulure"
+    ],
+    "étouffement|coincement": [
+      "risque_physique",
+      "etouffement_asphyxie"
+    ],
+    "étouffement|coupures": [
+      "risque_physique",
+      "etouffement_asphyxie"
+    ],
+    "étouffement|etranglement": [
+      "etouffement_asphyxie"
+    ],
+    "étouffement|etranglement|coincement": [
+      "risque_physique",
+      "etouffement_asphyxie"
+    ],
+    "étouffement|risque chimique": [
+      "contaminant_chimique",
+      "etouffement_asphyxie"
+    ],
+    "étouffement|risque chimique|dommage à la vue": [
+      "contaminant_chimique",
+      "risque_physique",
+      "etouffement_asphyxie"
+    ],
+    "étouffement|risque chimique|dommages à la vue": [
+      "contaminant_chimique",
+      "risque_physique",
+      "etouffement_asphyxie"
+    ],
+    "étouffement|strangulation": [
+      "etouffement_asphyxie"
+    ],
+    "étouffement|suffocation": [
+      "etouffement_asphyxie"
+    ],
+    "étouffement|suffocation|brûlures": [
+      "etouffement_asphyxie",
+      "incendie_electrique_brulure"
+    ],
+    "étouffement|suffocation|coincement": [
+      "risque_physique",
+      "etouffement_asphyxie"
+    ],
+    "étouffement|suffocation|etranglement": [
+      "etouffement_asphyxie"
+    ],
+    "étouffement|suffocation|strangulation|lésion auditive": [
+      "risque_physique",
+      "etouffement_asphyxie"
+    ]
+  },
+  "category_distinct_value_counts": {
+    "contamination_microbiologique": 98,
+    "allergene_non_declare": 12,
+    "corps_etranger": 15,
+    "contaminant_chimique": 123,
+    "anomalie_etiquetage": 19,
+    "risque_physique": 98,
+    "etouffement_asphyxie": 67,
+    "incendie_electrique_brulure": 64,
+    "defaut_fabrication": 38,
+    "autre_indetermine": 5
+  },
+  "other_indetermine_values": [
+    "autre risque",
+    "environnement",
+    "présence ogm",
+    "risque environnemental",
+    "risque sanitaire/autre"
+  ]
+}
