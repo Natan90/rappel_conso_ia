@@ -1,0 +1,7 @@
+{
+  "locked": true,
+  "split": "test",
+  "case_count": 150,
+  "locked_at": "2026-12-06",
+  "rule": "Do not modify test annotations for prompt tuning."
+}

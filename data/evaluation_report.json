@@ -1,0 +1,97 @@
+{
+  "seed": 2026,
+  "target_development": 450,
+  "target_test": 150,
+  "selected_development": 450,
+  "selected_test": 150,
+  "selected_total": 600,
+  "development_manual_annotations": 92,
+  "development_automatic_annotations": 358,
+  "development_missing_annotations": 0,
+  "invalid_category_rows": 0,
+  "development_ambiguous_counts": {
+    "non": 321,
+    "oui": 129
+  },
+  "development_manual_category_counts": {
+    "contamination_microbiologique": 57,
+    "defaut_fabrication": 26,
+    "autre_indetermine": 129,
+    "allergene_non_declare": 50,
+    "anomalie_etiquetage": 61,
+    "corps_etranger": 46,
+    "risque_physique": 38,
+    "incendie_electrique_brulure": 48,
+    "contaminant_chimique": 36,
+    "etouffement_asphyxie": 16
+  },
+  "test_annotations": 150,
+  "unique_motifs": 600,
+  "coverage_complete": true,
+  "coverage_per_category": {
+    "contamination_microbiologique": {
+      "development": 45,
+      "test": 15
+    },
+    "allergene_non_declare": {
+      "development": 45,
+      "test": 15
+    },
+    "corps_etranger": {
+      "development": 45,
+      "test": 15
+    },
+    "contaminant_chimique": {
+      "development": 45,
+      "test": 15
+    },
+    "anomalie_etiquetage": {
+      "development": 45,
+      "test": 15
+    },
+    "risque_physique": {
+      "development": 45,
+      "test": 15
+    },
+    "etouffement_asphyxie": {
+      "development": 45,
+      "test": 15
+    },
+    "incendie_electrique_brulure": {
+      "development": 45,
+      "test": 15
+    },
+    "defaut_fabrication": {
+      "development": 45,
+      "test": 15
+    },
+    "autre_indetermine": {
+      "development": 45,
+      "test": 15
+    }
+  },
+  "source_csv": "data/rappelconso-v2-gtin-espaces.csv",
+  "annotation_csv": "data/evaluation_manual.csv",
+  "test_human_validated": 150,
+  "test_assisted_preannotation": 150,
+  "test_missing_annotations": 0,
+  "test_invalid_category_rows": 0,
+  "test_ambiguous_counts": {
+    "non": 105,
+    "oui": 45
+  },
+  "test_category_counts": {
+    "contamination_microbiologique": 15,
+    "defaut_fabrication": 13,
+    "anomalie_etiquetage": 23,
+    "allergene_non_declare": 14,
+    "autre_indetermine": 45,
+    "corps_etranger": 11,
+    "contaminant_chimique": 14,
+    "risque_physique": 6,
+    "incendie_electrique_brulure": 17,
+    "etouffement_asphyxie": 5
+  },
+  "test_locked": true,
+  "test_locked_at": "2026-12-06"
+}

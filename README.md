@@ -7,6 +7,14 @@ Application web étudiant pour étudier deux notions d'IA sur les rappels de pro
 
 Le rapport détaillé de l'étape 1 est disponible dans
 [`rapports/rapport_etape_1.md`](rapports/rapport_etape_1.md).
+Le rapport de l'étape 2 est disponible dans
+[`rapports/rapport_etape_2.md`](rapports/rapport_etape_2.md).
+
+Le jeu de validation comporte 600 cas : 450 sont réservés au développement
+du prompt et 150 sont verrouillés pour l'évaluation finale. Le fichier
+principal est [`data/evaluation_manual.csv`](data/evaluation_manual.csv) et
+la liste revue du jeu test est
+[`data/evaluation_test_assisted.csv`](data/evaluation_test_assisted.csv).
 
 ## Données
 
