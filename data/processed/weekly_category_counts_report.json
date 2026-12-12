@@ -27,7 +27,7 @@
   "source_file": "data/source/rappelconso-v2-gtin-espaces.csv",
   "source_url": "https://data.economie.gouv.fr/explore/dataset/rappelconso-v2-gtin-espaces/",
   "source_api_endpoint": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/exports/csv",
-  "data_retrieved_at_utc": "2026-12-12T15:32:09.940629+00:00",
+  "data_retrieved_at_utc": "2026-12-12T16:04:03.594789+00:00",
   "api_record_count": 19467,
   "license": "Licence Ouverte"
 }

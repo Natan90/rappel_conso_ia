@@ -212,78 +212,78 @@
     },
     "holt_winters_additive": {
       "global": {
-        "mae": 4.5314015703709165,
-        "mase": 1.215432326916051,
+        "mae": 4.518229008884229,
+        "mase": 1.2147656489161296,
         "forecast_count": 400,
         "mase_count": 400
       },
       "per_category": {
         "contamination_microbiologique": {
-          "mae": 12.264267242418423,
-          "mase": 1.3494805948572572,
+          "mae": 12.260069520356064,
+          "mase": 1.3490282971602812,
           "forecast_count": 40,
           "mase_count": 40,
           "mase_zero_scale_folds": 0
         },
         "allergene_non_declare": {
-          "mae": 2.0380016876411746,
-          "mase": 1.0614534498524317,
+          "mae": 2.0379848408168266,
+          "mase": 1.0614447303785783,
           "forecast_count": 40,
           "mase_count": 40,
           "mase_zero_scale_folds": 0
         },
         "corps_etranger": {
-          "mae": 1.5576840302684913,
-          "mase": 0.7547722164484416,
+          "mae": 1.5576617174304515,
+          "mase": 0.7547611845169625,
           "forecast_count": 40,
           "mase_count": 40,
           "mase_zero_scale_folds": 0
         },
         "contaminant_chimique": {
-          "mae": 9.778437631176795,
-          "mase": 0.5078341683512752,
+          "mae": 9.650019550361174,
+          "mase": 0.5011218866268247,
           "forecast_count": 40,
           "mase_count": 40,
           "mase_zero_scale_folds": 0
         },
         "anomalie_etiquetage": {
-          "mae": 1.209497049187612,
-          "mase": 0.6721675713043482,
+          "mae": 1.2102663460903442,
+          "mase": 0.6725935514288016,
           "forecast_count": 40,
           "mase_count": 40,
           "mase_zero_scale_folds": 0
         },
         "risque_physique": {
-          "mae": 6.440877824412089,
-          "mase": 1.3188762432859116,
+          "mae": 6.440896907984285,
+          "mase": 1.318881365708227,
           "forecast_count": 40,
           "mase_count": 40,
           "mase_zero_scale_folds": 0
         },
         "etouffement_asphyxie": {
-          "mae": 2.3690973858972777,
-          "mase": 1.5097847867105707,
+          "mae": 2.3690951280443326,
+          "mase": 1.5097831685150116,
           "forecast_count": 40,
           "mase_count": 40,
           "mase_zero_scale_folds": 0
         },
         "incendie_electrique_brulure": {
-          "mae": 3.26700962667542,
-          "mase": 1.7842739049879568,
+          "mae": 3.2671777603159513,
+          "mase": 1.7843666453894258,
           "forecast_count": 40,
           "mase_count": 40,
           "mase_zero_scale_folds": 0
         },
         "defaut_fabrication": {
-          "mae": 2.4434139790669698,
-          "mase": 0.8089950935394687,
+          "mae": 2.4433821422627453,
+          "mase": 0.8089845491778336,
           "forecast_count": 40,
           "mase_count": 40,
           "mase_zero_scale_folds": 0
         },
         "autre_indetermine": {
-          "mae": 3.9457292469649103,
-          "mase": 2.3866852398228477,
+          "mae": 3.9457361751801203,
+          "mase": 2.3866911102593513,
           "forecast_count": 40,
           "mase_count": 40,
           "mase_zero_scale_folds": 0
@@ -292,7 +292,7 @@
     }
   },
   "source_api_endpoint": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/exports/csv",
-  "data_retrieved_at_utc": "2026-12-12T15:32:09.940629+00:00",
+  "data_retrieved_at_utc": "2026-12-12T16:04:03.594789+00:00",
   "source_start_week": "2018-01-22",
   "source_end_week": "2026-11-30",
   "source_week_count": 463

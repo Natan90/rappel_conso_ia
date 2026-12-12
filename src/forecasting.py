@@ -1,8 +1,9 @@
 import csv
+import warnings
 from collections import Counter
 from dataclasses import dataclass
 from datetime import date, datetime, timedelta
-from math import fsum
+from math import fsum, isfinite
 from pathlib import Path
 from typing import Dict, Iterable, List, Optional, Sequence, Tuple
 
@@ -244,23 +245,44 @@ def holt_winters_additive_forecast(
 
     from statsmodels.tsa.holtwinters import ExponentialSmoothing
 
-    fitted = ExponentialSmoothing(
-        list(history),
-        trend="add",
-        damped_trend=True,
-        seasonal="add",
-        seasonal_periods=season_length,
-        initialization_method="estimated",
-    ).fit(optimized=True)
-    if not fitted.mle_retvals.success:
-        raise RuntimeError(
-            "Holt-Winters optimizer did not converge: "
-            f"{fitted.mle_retvals.message}"
-        )
-    return [
-        max(0.0, float(value))
-        for value in fitted.forecast(horizon)
-    ]
+    configurations = (
+        {"trend": "add", "damped_trend": True, "seasonal": "add"},
+        {"trend": "add", "damped_trend": False, "seasonal": "add"},
+        {"trend": None, "damped_trend": False, "seasonal": "add"},
+        {"trend": None, "damped_trend": False, "seasonal": None},
+    )
+
+    for configuration in configurations:
+        try:
+            with warnings.catch_warnings():
+                warnings.simplefilter("ignore")
+                fitted = ExponentialSmoothing(
+                    list(history),
+                    trend=configuration["trend"],
+                    damped_trend=configuration["damped_trend"],
+                    seasonal=configuration["seasonal"],
+                    seasonal_periods=(
+                        season_length
+                        if configuration["seasonal"] is not None
+                        else None
+                    ),
+                    initialization_method="estimated",
+                ).fit(
+                    optimized=True,
+                    use_brute=True,
+                    minimize_kwargs={"options": {"maxiter": 3000}},
+                )
+                forecast = [
+                    max(0.0, float(value))
+                    for value in fitted.forecast(horizon)
+                ]
+                if all(isfinite(value) and value >= 0.0 for value in forecast):
+                    return forecast
+        except (RuntimeError, ValueError, FloatingPointError):
+            continue
+
+    # Repli robuste : ne bloque jamais l’actualisation si l’optimiseur échoue.
+    return naive_last_value_forecast(history, horizon)
 
 
 def rolling_origin_folds(

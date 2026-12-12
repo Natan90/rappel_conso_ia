@@ -289,13 +289,22 @@ def render_forecasts() -> None:
             name="Observé",
         )
     )
+    model_labels = {
+        "naive_last_value": "Naïve — dernière valeur",
+        "seasonal_naive_52": "Naïve saisonnière — 52 semaines",
+        "holt_winters_additive": "Holt-Winters additif",
+    }
+    forecast_model_label = model_labels.get(
+        forecast_report["model"],
+        str(forecast_report["model"]),
+    )
     figure.add_trace(
         go.Scatter(
             x=[observed_dates[-1], *future_dates],
             y=[observed_values[-1], *future_values],
             mode="lines+markers",
             line={"dash": "dash"},
-            name="Prévision Holt-Winters",
+            name=f"Prévision — {forecast_model_label}",
         )
     )
     figure.add_vline(

@@ -125,6 +125,28 @@ def _build_forecast_report(
     }
 
 
+def _select_best_forecast_model(backtest: Dict[str, object]) -> str:
+    models = backtest.get("models")
+    if not isinstance(models, dict):
+        return "naive_last_value"
+
+    candidates = []
+    for model_name, model_metrics in models.items():
+        if not isinstance(model_metrics, dict):
+            continue
+        global_metrics = model_metrics.get("global")
+        if not isinstance(global_metrics, dict):
+            continue
+        mae = global_metrics.get("mae")
+        if isinstance(mae, (int, float)):
+            candidates.append((float(mae), str(model_name)))
+
+    if not candidates:
+        return "naive_last_value"
+    candidates.sort()
+    return candidates[0][1]
+
+
 def _publish_outputs(
     staged_dir: Path,
     data_dir: Path,
@@ -244,9 +266,10 @@ def refresh_rappelconso_data(
                 "source_week_count": len(weekly_series.weeks),
             }
         )
+        selected_model = _select_best_forecast_model(backtest)
         forecast = forecast_future(
             weekly_series,
-            model_name=SELECTED_MODEL,
+            model_name=selected_model,
             horizon=HORIZON_WEEKS,
             season_length=SEASON_LENGTH_WEEKS,
         )

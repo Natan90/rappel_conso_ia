@@ -5,6 +5,7 @@ from unittest.mock import Mock
 
 from src.rappelconso_refresh import (
     API_EXPORT_URL,
+    _select_best_forecast_model,
     _validate_snapshot,
     refresh_rappelconso_data,
 )
@@ -47,6 +48,20 @@ class RappelConsoRefreshTests(unittest.TestCase):
             timeout=(10, 120),
         )
         response.raise_for_status.assert_called_once_with()
+
+    def test_selects_model_with_lowest_global_mae(self):
+        backtest = {
+            "models": {
+                "naive_last_value": {"global": {"mae": 4.1}},
+                "seasonal_naive_52": {"global": {"mae": 5.2}},
+                "holt_winters_additive": {"global": {"mae": 3.8}},
+            }
+        }
+
+        self.assertEqual(
+            _select_best_forecast_model(backtest),
+            "holt_winters_additive",
+        )
 
     def test_snapshot_rejects_duplicate_record_identifiers(self):
         row = {
