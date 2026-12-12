@@ -221,3 +221,8 @@ Les annotations automatiques restent explicitement identifiées dans
 `annotation_notes`. Elles ne doivent pas être confondues avec des annotations
 humaines indépendantes. Les cas `test` ne doivent plus être modifiés pour
 ajuster les prompts ; ils servent maintenant uniquement à l’évaluation finale.
+
+Pour l’étape 3, seules les 92 lignes `development` annotées pendant les lots
+guidés sont comptées comme référence humaine. Les 358 lignes annotées par
+heuristique sont exclues de cette métrique, mais restent disponibles pour
+l’accord avec la référence officielle de RappelConso.

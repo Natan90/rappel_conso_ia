@@ -1,0 +1,445 @@
+{
+  "case_count": 100,
+  "split": "development",
+  "provider": "ollama",
+  "model": "llama3.2:3b",
+  "temperature": 0,
+  "sampling": "stratified",
+  "seed": 2026,
+  "prompt_styles": {
+    "zero_shot": {
+      "official_reference": {
+        "case_count": 100,
+        "exact_match_accuracy": 0.19,
+        "micro_precision": 0.32105263157894737,
+        "micro_recall": 0.4326241134751773,
+        "micro_f1": 0.3685800604229607,
+        "macro_precision": 0.4953437534687534,
+        "macro_recall": 0.47729029424681596,
+        "macro_f1": 0.3774973102310102,
+        "per_category": {
+          "contamination_microbiologique": {
+            "support": 10,
+            "true_positive": 10,
+            "false_positive": 18,
+            "false_negative": 0,
+            "precision": 0.35714285714285715,
+            "recall": 1.0,
+            "f1": 0.5263157894736842
+          },
+          "allergene_non_declare": {
+            "support": 10,
+            "true_positive": 9,
+            "false_positive": 11,
+            "false_negative": 1,
+            "precision": 0.45,
+            "recall": 0.9,
+            "f1": 0.6
+          },
+          "corps_etranger": {
+            "support": 11,
+            "true_positive": 3,
+            "false_positive": 0,
+            "false_negative": 8,
+            "precision": 1.0,
+            "recall": 0.2727272727272727,
+            "f1": 0.42857142857142855
+          },
+          "contaminant_chimique": {
+            "support": 12,
+            "true_positive": 10,
+            "false_positive": 45,
+            "false_negative": 2,
+            "precision": 0.18181818181818182,
+            "recall": 0.8333333333333334,
+            "f1": 0.2985074626865672
+          },
+          "anomalie_etiquetage": {
+            "support": 18,
+            "true_positive": 3,
+            "false_positive": 3,
+            "false_negative": 15,
+            "precision": 0.5,
+            "recall": 0.16666666666666666,
+            "f1": 0.25
+          },
+          "risque_physique": {
+            "support": 18,
+            "true_positive": 10,
+            "false_positive": 16,
+            "false_negative": 8,
+            "precision": 0.38461538461538464,
+            "recall": 0.5555555555555556,
+            "f1": 0.4545454545454546
+          },
+          "etouffement_asphyxie": {
+            "support": 11,
+            "true_positive": 2,
+            "false_positive": 1,
+            "false_negative": 9,
+            "precision": 0.6666666666666666,
+            "recall": 0.18181818181818182,
+            "f1": 0.28571428571428575
+          },
+          "incendie_electrique_brulure": {
+            "support": 18,
+            "true_positive": 7,
+            "false_positive": 1,
+            "false_negative": 11,
+            "precision": 0.875,
+            "recall": 0.3888888888888889,
+            "f1": 0.5384615384615385
+          },
+          "defaut_fabrication": {
+            "support": 23,
+            "true_positive": 4,
+            "false_positive": 5,
+            "false_negative": 19,
+            "precision": 0.4444444444444444,
+            "recall": 0.17391304347826086,
+            "f1": 0.25
+          },
+          "autre_indetermine": {
+            "support": 10,
+            "true_positive": 3,
+            "false_positive": 29,
+            "false_negative": 7,
+            "precision": 0.09375,
+            "recall": 0.3,
+            "f1": 0.14285714285714285
+          }
+        }
+      },
+      "manual_reference": {
+        "case_count": 19,
+        "exact_match_accuracy": 0.5789473684210527,
+        "micro_precision": 0.6666666666666666,
+        "micro_recall": 0.9090909090909091,
+        "micro_f1": 0.7692307692307692,
+        "macro_precision": 0.26692307692307693,
+        "macro_recall": 0.23333333333333334,
+        "macro_f1": 0.2316933638443936,
+        "per_category": {
+          "contamination_microbiologique": {
+            "support": 10,
+            "true_positive": 10,
+            "false_positive": 3,
+            "false_negative": 0,
+            "precision": 0.7692307692307693,
+            "recall": 1.0,
+            "f1": 0.8695652173913044
+          },
+          "allergene_non_declare": {
+            "support": 9,
+            "true_positive": 9,
+            "false_positive": 1,
+            "false_negative": 0,
+            "precision": 0.9,
+            "recall": 1.0,
+            "f1": 0.9473684210526316
+          },
+          "corps_etranger": {
+            "support": 0,
+            "true_positive": 0,
+            "false_positive": 0,
+            "false_negative": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "contaminant_chimique": {
+            "support": 0,
+            "true_positive": 0,
+            "false_positive": 3,
+            "false_negative": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "anomalie_etiquetage": {
+            "support": 3,
+            "true_positive": 1,
+            "false_positive": 0,
+            "false_negative": 2,
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5
+          },
+          "risque_physique": {
+            "support": 0,
+            "true_positive": 0,
+            "false_positive": 1,
+            "false_negative": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "etouffement_asphyxie": {
+            "support": 0,
+            "true_positive": 0,
+            "false_positive": 0,
+            "false_negative": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "incendie_electrique_brulure": {
+            "support": 0,
+            "true_positive": 0,
+            "false_positive": 0,
+            "false_negative": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "defaut_fabrication": {
+            "support": 0,
+            "true_positive": 0,
+            "false_positive": 0,
+            "false_negative": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "autre_indetermine": {
+            "support": 0,
+            "true_positive": 0,
+            "false_positive": 2,
+            "false_negative": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "human_annotation_case_count": 19,
+      "invalid_responses": 9,
+      "detail_file": "data/experiments/ollama/development100/zero_shot_development.csv",
+      "errors": [
+        "12624: Unknown categories: erreur_d_etiquetage",
+        "3325: Unknown categories: erreur_d_etiquetage",
+        "11978: Unknown categories: erreur_de_dlc, erreur_de_lot",
+        "9318: Unknown categories: erreur d'étiquetage",
+        "49539: Invalid JSON: Expecting value: line 1 column 1 (char 0)",
+        "14945: Unknown categories: blessures_bouche",
+        "7082: Unknown categories: autouffement_asphyxie",
+        "48286: Unknown categories: autouffement_asphyxie",
+        "49702: Invalid JSON: Expecting value: line 1 column 1 (char 0)"
+      ]
+    },
+    "few_shot": {
+      "official_reference": {
+        "case_count": 100,
+        "exact_match_accuracy": 0.23,
+        "micro_precision": 0.4340659340659341,
+        "micro_recall": 0.5602836879432624,
+        "micro_f1": 0.48916408668730654,
+        "macro_precision": 0.6399719724719725,
+        "macro_recall": 0.625467720685112,
+        "macro_f1": 0.5618362835060565,
+        "per_category": {
+          "contamination_microbiologique": {
+            "support": 10,
+            "true_positive": 10,
+            "false_positive": 5,
+            "false_negative": 0,
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8
+          },
+          "allergene_non_declare": {
+            "support": 10,
+            "true_positive": 10,
+            "false_positive": 1,
+            "false_negative": 0,
+            "precision": 0.9090909090909091,
+            "recall": 1.0,
+            "f1": 0.9523809523809523
+          },
+          "corps_etranger": {
+            "support": 11,
+            "true_positive": 6,
+            "false_positive": 0,
+            "false_negative": 5,
+            "precision": 1.0,
+            "recall": 0.5454545454545454,
+            "f1": 0.7058823529411764
+          },
+          "contaminant_chimique": {
+            "support": 12,
+            "true_positive": 10,
+            "false_positive": 10,
+            "false_negative": 2,
+            "precision": 0.5,
+            "recall": 0.8333333333333334,
+            "f1": 0.625
+          },
+          "anomalie_etiquetage": {
+            "support": 18,
+            "true_positive": 5,
+            "false_positive": 4,
+            "false_negative": 13,
+            "precision": 0.5555555555555556,
+            "recall": 0.2777777777777778,
+            "f1": 0.3703703703703704
+          },
+          "risque_physique": {
+            "support": 18,
+            "true_positive": 15,
+            "false_positive": 20,
+            "false_negative": 3,
+            "precision": 0.42857142857142855,
+            "recall": 0.8333333333333334,
+            "f1": 0.5660377358490566
+          },
+          "etouffement_asphyxie": {
+            "support": 11,
+            "true_positive": 6,
+            "false_positive": 1,
+            "false_negative": 5,
+            "precision": 0.8571428571428571,
+            "recall": 0.5454545454545454,
+            "f1": 0.6666666666666665
+          },
+          "incendie_electrique_brulure": {
+            "support": 18,
+            "true_positive": 7,
+            "false_positive": 1,
+            "false_negative": 11,
+            "precision": 0.875,
+            "recall": 0.3888888888888889,
+            "f1": 0.5384615384615385
+          },
+          "defaut_fabrication": {
+            "support": 23,
+            "true_positive": 3,
+            "false_positive": 3,
+            "false_negative": 20,
+            "precision": 0.5,
+            "recall": 0.13043478260869565,
+            "f1": 0.20689655172413793
+          },
+          "autre_indetermine": {
+            "support": 10,
+            "true_positive": 7,
+            "false_positive": 58,
+            "false_negative": 3,
+            "precision": 0.1076923076923077,
+            "recall": 0.7,
+            "f1": 0.18666666666666665
+          }
+        }
+      },
+      "manual_reference": {
+        "case_count": 19,
+        "exact_match_accuracy": 0.47368421052631576,
+        "micro_precision": 0.625,
+        "micro_recall": 0.9090909090909091,
+        "micro_f1": 0.7407407407407406,
+        "macro_precision": 0.2409090909090909,
+        "macro_recall": 0.23333333333333334,
+        "macro_f1": 0.23523809523809525,
+        "per_category": {
+          "contamination_microbiologique": {
+            "support": 10,
+            "true_positive": 10,
+            "false_positive": 1,
+            "false_negative": 0,
+            "precision": 0.9090909090909091,
+            "recall": 1.0,
+            "f1": 0.9523809523809523
+          },
+          "allergene_non_declare": {
+            "support": 9,
+            "true_positive": 9,
+            "false_positive": 0,
+            "false_negative": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "corps_etranger": {
+            "support": 0,
+            "true_positive": 0,
+            "false_positive": 0,
+            "false_negative": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "contaminant_chimique": {
+            "support": 0,
+            "true_positive": 0,
+            "false_positive": 0,
+            "false_negative": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "anomalie_etiquetage": {
+            "support": 3,
+            "true_positive": 1,
+            "false_positive": 1,
+            "false_negative": 2,
+            "precision": 0.5,
+            "recall": 0.3333333333333333,
+            "f1": 0.4
+          },
+          "risque_physique": {
+            "support": 0,
+            "true_positive": 0,
+            "false_positive": 0,
+            "false_negative": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "etouffement_asphyxie": {
+            "support": 0,
+            "true_positive": 0,
+            "false_positive": 0,
+            "false_negative": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "incendie_electrique_brulure": {
+            "support": 0,
+            "true_positive": 0,
+            "false_positive": 0,
+            "false_negative": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "defaut_fabrication": {
+            "support": 0,
+            "true_positive": 0,
+            "false_positive": 0,
+            "false_negative": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "autre_indetermine": {
+            "support": 0,
+            "true_positive": 0,
+            "false_positive": 10,
+            "false_negative": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "human_annotation_case_count": 19,
+      "invalid_responses": 3,
+      "detail_file": "data/experiments/ollama/development100/few_shot_development.csv",
+      "errors": [
+        "49733: Unknown categories: autouffement_asphyxie",
+        "49671: Unknown categories: autouffement_asphyxie",
+        "47608: Invalid JSON: Expecting value: line 1 column 1 (char 0)"
+      ]
+    }
+  }
+}

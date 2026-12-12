@@ -1,0 +1,40 @@
+{
+  "source_file": "data/evaluation_manual.csv",
+  "output_file": "data/evaluation_reduced_100_25.csv",
+  "source_case_count": 600,
+  "selected_case_count": 125,
+  "development_count": 100,
+  "development_seed": 2026,
+  "development_official_category_counts": {
+    "allergene_non_declare": 10,
+    "anomalie_etiquetage": 18,
+    "defaut_fabrication": 23,
+    "autre_indetermine": 10,
+    "contaminant_chimique": 12,
+    "incendie_electrique_brulure": 18,
+    "risque_physique": 18,
+    "contamination_microbiologique": 10,
+    "corps_etranger": 11,
+    "etouffement_asphyxie": 11
+  },
+  "development_user_manual_annotation_count": 19,
+  "development_heuristic_annotation_count": 81,
+  "test_count": 25,
+  "test_seed": 2027,
+  "test_official_category_counts": {
+    "allergene_non_declare": 2,
+    "anomalie_etiquetage": 4,
+    "defaut_fabrication": 4,
+    "autre_indetermine": 2,
+    "contaminant_chimique": 2,
+    "contamination_microbiologique": 7,
+    "corps_etranger": 2,
+    "etouffement_asphyxie": 2,
+    "risque_physique": 4,
+    "incendie_electrique_brulure": 2
+  },
+  "test_locked": true,
+  "test_lock_file": "data/evaluation_reduced_100_25_test.lock.json",
+  "test_ids_are_in_original_locked_review": true,
+  "test_and_development_disjoint": true
+}

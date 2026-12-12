@@ -1,0 +1,355 @@
+{
+  "model": "holt_winters_additive",
+  "horizon_weeks": 8,
+  "season_length_weeks": 52,
+  "training_week_count": 462,
+  "training_start_week": "2018-01-22",
+  "training_end_week": "2026-11-23",
+  "forecast_start_week": "2026-11-30",
+  "forecast_end_week": "2027-01-18",
+  "prediction_intervals": null,
+  "prediction_intervals_note": "No calibrated prediction intervals are produced by this prototype.",
+  "forecast_csv": "data/future_forecasts.csv",
+  "predictions": {
+    "contamination_microbiologique": [
+      {
+        "week_start": "2026-11-30",
+        "predicted_count": 24.587827572805026
+      },
+      {
+        "week_start": "2026-12-07",
+        "predicted_count": 22.838627775510243
+      },
+      {
+        "week_start": "2026-12-14",
+        "predicted_count": 25.55563108603534
+      },
+      {
+        "week_start": "2026-12-21",
+        "predicted_count": 22.939499157124278
+      },
+      {
+        "week_start": "2026-12-28",
+        "predicted_count": 20.126523633947194
+      },
+      {
+        "week_start": "2027-01-04",
+        "predicted_count": 23.81767452199519
+      },
+      {
+        "week_start": "2027-01-11",
+        "predicted_count": 20.87617669654406
+      },
+      {
+        "week_start": "2027-01-18",
+        "predicted_count": 20.79764285051285
+      }
+    ],
+    "allergene_non_declare": [
+      {
+        "week_start": "2026-11-30",
+        "predicted_count": 1.496142772009484
+      },
+      {
+        "week_start": "2026-12-07",
+        "predicted_count": 1.2463895925126791
+      },
+      {
+        "week_start": "2026-12-14",
+        "predicted_count": 1.2411981186137717
+      },
+      {
+        "week_start": "2026-12-21",
+        "predicted_count": 0.3659533016560754
+      },
+      {
+        "week_start": "2026-12-28",
+        "predicted_count": 0.11456335139521645
+      },
+      {
+        "week_start": "2027-01-04",
+        "predicted_count": 0.11257016604052672
+      },
+      {
+        "week_start": "2027-01-11",
+        "predicted_count": 0.7197440289702288
+      },
+      {
+        "week_start": "2027-01-18",
+        "predicted_count": 0.828042315720316
+      }
+    ],
+    "corps_etranger": [
+      {
+        "week_start": "2026-11-30",
+        "predicted_count": 1.723071736743129
+      },
+      {
+        "week_start": "2026-12-07",
+        "predicted_count": 0.9693014009940906
+      },
+      {
+        "week_start": "2026-12-14",
+        "predicted_count": 0.9657970680452379
+      },
+      {
+        "week_start": "2026-12-21",
+        "predicted_count": 0.7122399519837757
+      },
+      {
+        "week_start": "2026-12-28",
+        "predicted_count": 1.458784978897865
+      },
+      {
+        "week_start": "2027-01-04",
+        "predicted_count": 1.9559582766723524
+      },
+      {
+        "week_start": "2027-01-11",
+        "predicted_count": 1.7740982401013836
+      },
+      {
+        "week_start": "2027-01-18",
+        "predicted_count": 1.9922793583406038
+      }
+    ],
+    "contaminant_chimique": [
+      {
+        "week_start": "2026-11-30",
+        "predicted_count": 3.211066661782434
+      },
+      {
+        "week_start": "2026-12-07",
+        "predicted_count": 0.0
+      },
+      {
+        "week_start": "2026-12-14",
+        "predicted_count": 0.0
+      },
+      {
+        "week_start": "2026-12-21",
+        "predicted_count": 0.0
+      },
+      {
+        "week_start": "2026-12-28",
+        "predicted_count": 0.0
+      },
+      {
+        "week_start": "2027-01-04",
+        "predicted_count": 2.4250759656425664
+      },
+      {
+        "week_start": "2027-01-11",
+        "predicted_count": 0.0
+      },
+      {
+        "week_start": "2027-01-18",
+        "predicted_count": 3.759836684681526
+      }
+    ],
+    "anomalie_etiquetage": [
+      {
+        "week_start": "2026-11-30",
+        "predicted_count": 1.377173617309776
+      },
+      {
+        "week_start": "2026-12-07",
+        "predicted_count": 1.001635998577128
+      },
+      {
+        "week_start": "2026-12-14",
+        "predicted_count": 1.2507754376724494
+      },
+      {
+        "week_start": "2026-12-21",
+        "predicted_count": 0.12304554693869796
+      },
+      {
+        "week_start": "2026-12-28",
+        "predicted_count": 0.37428704413907665
+      },
+      {
+        "week_start": "2027-01-04",
+        "predicted_count": 0.624486483066355
+      },
+      {
+        "week_start": "2027-01-11",
+        "predicted_count": 15.840306111658355
+      },
+      {
+        "week_start": "2027-01-18",
+        "predicted_count": 1.009242585223157
+      }
+    ],
+    "risque_physique": [
+      {
+        "week_start": "2026-11-30",
+        "predicted_count": 13.859660284044423
+      },
+      {
+        "week_start": "2026-12-07",
+        "predicted_count": 12.709297269549904
+      },
+      {
+        "week_start": "2026-12-14",
+        "predicted_count": 11.431991232845524
+      },
+      {
+        "week_start": "2026-12-21",
+        "predicted_count": 7.781751436971655
+      },
+      {
+        "week_start": "2026-12-28",
+        "predicted_count": 9.004840419716949
+      },
+      {
+        "week_start": "2027-01-04",
+        "predicted_count": 8.481943918121294
+      },
+      {
+        "week_start": "2027-01-11",
+        "predicted_count": 10.111031141400122
+      },
+      {
+        "week_start": "2027-01-18",
+        "predicted_count": 9.222360613967188
+      }
+    ],
+    "etouffement_asphyxie": [
+      {
+        "week_start": "2026-11-30",
+        "predicted_count": 2.9053468257506734
+      },
+      {
+        "week_start": "2026-12-07",
+        "predicted_count": 4.102735996628017
+      },
+      {
+        "week_start": "2026-12-14",
+        "predicted_count": 3.0558907561901325
+      },
+      {
+        "week_start": "2026-12-21",
+        "predicted_count": 2.76404433817753
+      },
+      {
+        "week_start": "2026-12-28",
+        "predicted_count": 2.226595091933697
+      },
+      {
+        "week_start": "2027-01-04",
+        "predicted_count": 1.1930590630820448
+      },
+      {
+        "week_start": "2027-01-11",
+        "predicted_count": 2.4309086284149646
+      },
+      {
+        "week_start": "2027-01-18",
+        "predicted_count": 2.4000541587794793
+      }
+    ],
+    "incendie_electrique_brulure": [
+      {
+        "week_start": "2026-11-30",
+        "predicted_count": 6.1340608020979035
+      },
+      {
+        "week_start": "2026-12-07",
+        "predicted_count": 5.621230137279633
+      },
+      {
+        "week_start": "2026-12-14",
+        "predicted_count": 6.233388652018022
+      },
+      {
+        "week_start": "2026-12-21",
+        "predicted_count": 4.470317464513284
+      },
+      {
+        "week_start": "2026-12-28",
+        "predicted_count": 3.7073481534502593
+      },
+      {
+        "week_start": "2027-01-04",
+        "predicted_count": 5.3195922034831
+      },
+      {
+        "week_start": "2027-01-11",
+        "predicted_count": 5.171772884172033
+      },
+      {
+        "week_start": "2027-01-18",
+        "predicted_count": 5.830278515486789
+      }
+    ],
+    "defaut_fabrication": [
+      {
+        "week_start": "2026-11-30",
+        "predicted_count": 3.1333274620865215
+      },
+      {
+        "week_start": "2026-12-07",
+        "predicted_count": 3.619896116507146
+      },
+      {
+        "week_start": "2026-12-14",
+        "predicted_count": 3.618972723788151
+      },
+      {
+        "week_start": "2026-12-21",
+        "predicted_count": 1.6312724661130846
+      },
+      {
+        "week_start": "2026-12-28",
+        "predicted_count": 1.873341158243749
+      },
+      {
+        "week_start": "2027-01-04",
+        "predicted_count": 2.3573209339631287
+      },
+      {
+        "week_start": "2027-01-11",
+        "predicted_count": 17.260312218720724
+      },
+      {
+        "week_start": "2027-01-18",
+        "predicted_count": 2.5659102506838325
+      }
+    ],
+    "autre_indetermine": [
+      {
+        "week_start": "2026-11-30",
+        "predicted_count": 4.374916499913618
+      },
+      {
+        "week_start": "2026-12-07",
+        "predicted_count": 4.867726243699667
+      },
+      {
+        "week_start": "2026-12-14",
+        "predicted_count": 5.11392741391887
+      },
+      {
+        "week_start": "2026-12-21",
+        "predicted_count": 3.8820623389130495
+      },
+      {
+        "week_start": "2026-12-28",
+        "predicted_count": 4.0035588233219235
+      },
+      {
+        "week_start": "2027-01-04",
+        "predicted_count": 5.380559508323802
+      },
+      {
+        "week_start": "2027-01-11",
+        "predicted_count": 4.587899456741695
+      },
+      {
+        "week_start": "2027-01-18",
+        "predicted_count": 7.143541425399063
+      }
+    ]
+  }
+}

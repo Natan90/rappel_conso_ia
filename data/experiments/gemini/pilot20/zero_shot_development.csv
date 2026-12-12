@@ -1,0 +1,69 @@
+id,motif_rappel,official_categories,manual_categories,predicted_categories,valid,ambiguous,raw_response,error
+17960,le produit contient du blé (céréale contenant du gluten) mais cela n'est pas clairement indiqué dans la langue appropriée sur l'emballage.,allergene_non_declare,allergene_non_declare,allergene_non_declare|anomalie_etiquetage,True,False,"{""categories"":[""allergene_non_declare"",""anomalie_etiquetage""],""ambiguous"":false}",
+15132,absence de mention  contient des sulfites  alors que le produit en contient.,allergene_non_declare,allergene_non_declare,allergene_non_declare|anomalie_etiquetage,True,False,"{""categories"":[""allergene_non_declare"",""anomalie_etiquetage""],""ambiguous"":false}",
+3325,erreur d’étiquetage : dlc étiquetée au 18/01/32 au lieu du 07/09/2021¤,anomalie_etiquetage|defaut_fabrication,anomalie_etiquetage,anomalie_etiquetage,True,False,"{""categories"":[""anomalie_etiquetage""],""ambiguous"":false}",
+20062,"les nouvelles étiquettes reçues comportaient une couche de vernis sur la zone d’impression de la dlc/lot, ce qui empêche une bonne adhérence de l’encre.¤en conséquence, ces informations peuvent être illisibles ou s’effacer à l’humidité.",anomalie_etiquetage|defaut_fabrication,anomalie_etiquetage,anomalie_etiquetage,True,False,"{
+  ""categories"": [
+    ""anomalie_etiquetage""
+  ],
+  ""ambiguous"": false
+}",
+13275,présence d'acrylamide à une teneur supérieure à la teneur de référence.,autre_indetermine,autre_indetermine,contaminant_chimique,True,False,"{
+  ""categories"": [
+    ""contaminant_chimique""
+  ],
+  ""ambiguous"": false
+}",
+16226,présences de nitrosamines qui peut être cancérigène en concentration trop élevée.,autre_indetermine,autre_indetermine,contaminant_chimique,True,False,"{""categories"":[""contaminant_chimique""],""ambiguous"":false}",
+5239,etiquette non conforme.¤produit chimique très inflammable. absence de certaines mentions de danger obligatoires.,contaminant_chimique|incendie_electrique_brulure,contaminant_chimique,anomalie_etiquetage|contaminant_chimique,True,False,"{
+  ""categories"": [
+    ""anomalie_etiquetage"",
+    ""contaminant_chimique""
+  ],
+  ""ambiguous"": false
+}",
+9632,présence d'un pesticide à un taux non conforme à la règlementation en vigueur.,contaminant_chimique,contaminant_chimique,contaminant_chimique,True,False,"{""categories"":[""contaminant_chimique""],""ambiguous"":false}",
+17380,taux de listeria supérieur à la norme,contamination_microbiologique,contamination_microbiologique,contamination_microbiologique,True,False,"{
+  ""categories"": [
+    ""contamination_microbiologique""
+  ],
+  ""ambiguous"": false
+}",
+19370,suspicion de contamination à listeria monocytogenes,contamination_microbiologique,contamination_microbiologique,contamination_microbiologique,True,False,"{
+  ""categories"": [
+    ""contamination_microbiologique""
+  ],
+  ""ambiguous"": false
+}",
+22403,présence de corps étrangers verre,corps_etranger,corps_etranger,corps_etranger,True,False,"{
+  ""categories"": [
+    ""corps_etranger""
+  ],
+  ""ambiguous"": false
+}",
+23403,absence de contrôle d'un moyen de maîtrise (filtre),corps_etranger,autre_indetermine,defaut_fabrication,True,False,"{""categories"":[""defaut_fabrication""],""ambiguous"":false}",
+17015,erreur d'étiquetage de la dlc,anomalie_etiquetage|defaut_fabrication,anomalie_etiquetage,anomalie_etiquetage,True,False,"{
+  ""categories"": [
+    ""anomalie_etiquetage""
+  ],
+  ""ambiguous"": false
+}",
+5427,dlc erronée,anomalie_etiquetage|defaut_fabrication,anomalie_etiquetage,anomalie_etiquetage,True,False,"{
+  ""categories"": [
+    ""anomalie_etiquetage""
+  ],
+  ""ambiguous"": false
+}",
+19638,"ce produit est rappelé en raison de la présence d’éléments amovibles de petite taille, pouvant présenter un risque d’étouffement en cas d'ingestion par des enfants. de plus, certaines instructions relatives à l'utilisation et à l'entretien manquent.",etouffement_asphyxie,etouffement_asphyxie,anomalie_etiquetage|etouffement_asphyxie,True,False,"{""categories"":[""etouffement_asphyxie"",""anomalie_etiquetage""],""ambiguous"":false}",
+49733,le matériau de rembourrage fibreux du jouet est facilement accessible. un petit enfant pourrait mettre du matériel de rembourrage dans la bouche et s'étouffer.,etouffement_asphyxie,autre_indetermine,etouffement_asphyxie|risque_physique,True,False,"{""categories"":[""etouffement_asphyxie"",""risque_physique""],""ambiguous"":false}",
+47965,"la conduite de carburant diesel est trop proche du faisceau de câblage, ce qui peut causer le frottement de la conduite de carburant contre les fils et l'usure. cela peut entraîner une fuite de carburant sous la voiture, créant un risque d'incendie.",incendie_electrique_brulure,incendie_electrique_brulure,defaut_fabrication|incendie_electrique_brulure,True,False,"{
+  ""categories"": [""incendie_electrique_brulure"", ""defaut_fabrication""],
+  ""ambiguous"": false
+}",
+4423,le produit présente une construction et une résistance à l’humidité telle qu'il existe un risque de choc électrique pour l'utilisateur,risque_physique|incendie_electrique_brulure,risque_physique|incendie_electrique_brulure,incendie_electrique_brulure,True,False,"{
+  ""categories"": [
+    ""incendie_electrique_brulure""
+  ],
+  ""ambiguous"": false
+}",
+48286,"la tension de la batterie haute tension (hv) peut chuter rapidement lorsque la pédale d’accélérateur est pressée rapidement pour accélérer davantage le véhicule après qu’elle a été conduite en «mode ve» par des températures extérieures froides. en conséquence, le système hybride s’arrêtera, entraînant une perte de puissance motrice, ce qui peut entraîner un risque accru d’accident.",risque_physique,autre_indetermine,defaut_fabrication,True,False,"{""categories"":[""defaut_fabrication""],""ambiguous"":false}",
