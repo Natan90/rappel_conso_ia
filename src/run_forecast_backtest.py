@@ -21,22 +21,22 @@ def main() -> None:
     parser.add_argument(
         "--input",
         type=Path,
-        default=Path("data/weekly_category_counts.csv"),
+        default=Path("data/processed/weekly_category_counts.csv"),
     )
     parser.add_argument(
         "--output",
         type=Path,
-        default=Path("data/forecast_backtest_report.json"),
+        default=Path("data/forecasts/forecast_backtest_report.json"),
     )
     parser.add_argument(
         "--forecast-output",
         type=Path,
-        default=Path("data/future_forecasts.csv"),
+        default=Path("data/forecasts/future_forecasts.csv"),
     )
     parser.add_argument(
         "--forecast-report",
         type=Path,
-        default=Path("data/final_forecast_report.json"),
+        default=Path("data/forecasts/final_forecast_report.json"),
     )
     parser.add_argument("--horizon", type=int, default=8)
     parser.add_argument("--folds", type=int, default=5)

@@ -4,7 +4,7 @@
   "prompt_style": "few_shot",
   "temperature": 0,
   "split": "test",
-  "lock_file": "data/evaluation_reduced_100_25_test.lock.json",
+  "lock_file": "data/evaluation/evaluation_reduced_100_25_test.lock.json",
   "test_ids": [
     "7622",
     "3251",

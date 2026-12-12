@@ -1,0 +1,33 @@
+{
+  "source_row_count": 19467,
+  "included_row_count": 19383,
+  "excluded_boundary_row_count": 84,
+  "missing_motif_row_count": 1,
+  "unclassified_included_row_count": 0,
+  "first_observed_date": "2018-01-19",
+  "last_observed_date": "2026-12-12",
+  "excluded_first_partial_week_monday": "2018-01-15",
+  "excluded_last_partial_week_monday": "2026-12-07",
+  "first_included_week_monday": "2018-01-22",
+  "last_included_week_monday": "2026-11-30",
+  "week_count": 463,
+  "week_start": "Monday",
+  "category_counts": {
+    "contamination_microbiologique": 6551,
+    "allergene_non_declare": 671,
+    "corps_etranger": 792,
+    "contaminant_chimique": 5823,
+    "anomalie_etiquetage": 535,
+    "risque_physique": 2856,
+    "etouffement_asphyxie": 827,
+    "incendie_electrique_brulure": 992,
+    "defaut_fabrication": 1056,
+    "autre_indetermine": 779
+  },
+  "source_file": "data/source/rappelconso-v2-gtin-espaces.csv",
+  "source_url": "https://data.economie.gouv.fr/explore/dataset/rappelconso-v2-gtin-espaces/",
+  "source_api_endpoint": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/exports/csv",
+  "data_retrieved_at_utc": "2026-12-12T15:32:09.940629+00:00",
+  "api_record_count": 19467,
+  "license": "Licence Ouverte"
+}

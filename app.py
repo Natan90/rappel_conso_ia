@@ -4,12 +4,17 @@ from pathlib import Path
 from typing import Dict, List
 
 import plotly.graph_objects as go
+import requests
 import streamlit as st
 
+from src.rappelconso_refresh import refresh_rappelconso_data
 from src.taxonomy import CATEGORIES
 
 
 DATA_DIR = Path("data")
+EVALUATION_DIR = DATA_DIR / "evaluation"
+FORECAST_DIR = DATA_DIR / "forecasts"
+PROCESSED_DIR = DATA_DIR / "processed"
 DEV_OUTPUT_DIR = DATA_DIR / "experiments/ollama/development100"
 TEST_OUTPUT_DIR = DATA_DIR / "experiments/ollama/final_test25"
 
@@ -71,12 +76,14 @@ def render_overview() -> None:
     )
 
     try:
-        weekly_rows = read_csv_rows(str(DATA_DIR / "weekly_category_counts.csv"))
+        weekly_rows = read_csv_rows(
+            str(PROCESSED_DIR / "weekly_category_counts.csv")
+        )
         series_report = read_json_report(
-            str(DATA_DIR / "weekly_category_counts_report.json")
+            str(PROCESSED_DIR / "weekly_category_counts_report.json")
         )
         forecast_report = read_json_report(
-            str(DATA_DIR / "final_forecast_report.json")
+            str(FORECAST_DIR / "final_forecast_report.json")
         )
     except (FileNotFoundError, ValueError) as error:
         show_data_error(error)
@@ -95,6 +102,11 @@ def render_overview() -> None:
         "Les catégories peuvent se chevaucher : leur somme n’est pas le "
         "nombre de rappels distincts."
     )
+    if "data_retrieved_at_utc" in series_report:
+        st.caption(
+            "Dernière récupération via l’API RappelConso (UTC) : "
+            f"{series_report['data_retrieved_at_utc']}."
+        )
 
     category = st.selectbox(
         "Catégorie à explorer",
@@ -150,7 +162,7 @@ def render_classification() -> None:
             annotations = {
                 row["id"]: row
                 for row in read_csv_rows(
-                    str(DATA_DIR / "evaluation_reduced_100_25.csv")
+                    str(EVALUATION_DIR / "evaluation_reduced_100_25.csv")
                 )
             }
         else:
@@ -160,7 +172,7 @@ def render_classification() -> None:
             annotations = {
                 row["id"]: row
                 for row in read_csv_rows(
-                    str(DATA_DIR / "evaluation_reduced_100_25.csv")
+                    str(EVALUATION_DIR / "evaluation_reduced_100_25.csv")
                 )
             }
     except (FileNotFoundError, ValueError) as error:
@@ -241,13 +253,17 @@ def render_classification() -> None:
 def render_forecasts() -> None:
     st.title("Prévisions hebdomadaires")
     try:
-        weekly_rows = read_csv_rows(str(DATA_DIR / "weekly_category_counts.csv"))
-        forecast_rows = read_csv_rows(str(DATA_DIR / "future_forecasts.csv"))
+        weekly_rows = read_csv_rows(
+            str(PROCESSED_DIR / "weekly_category_counts.csv")
+        )
+        forecast_rows = read_csv_rows(
+            str(FORECAST_DIR / "future_forecasts.csv")
+        )
         backtest = read_json_report(
-            str(DATA_DIR / "forecast_backtest_report.json")
+            str(FORECAST_DIR / "forecast_backtest_report.json")
         )
         forecast_report = read_json_report(
-            str(DATA_DIR / "final_forecast_report.json")
+            str(FORECAST_DIR / "final_forecast_report.json")
         )
     except (FileNotFoundError, ValueError) as error:
         show_data_error(error)
@@ -334,10 +350,10 @@ def render_evaluation_and_sources() -> None:
             str(TEST_OUTPUT_DIR / "final_test_report.json")
         )
         backtest = read_json_report(
-            str(DATA_DIR / "forecast_backtest_report.json")
+            str(FORECAST_DIR / "forecast_backtest_report.json")
         )
         series_report = read_json_report(
-            str(DATA_DIR / "weekly_category_counts_report.json")
+            str(PROCESSED_DIR / "weekly_category_counts_report.json")
         )
     except (FileNotFoundError, ValueError) as error:
         show_data_error(error)
@@ -434,6 +450,8 @@ def render_evaluation_and_sources() -> None:
     st.markdown(
         f"""
         - Source : [RappelConso — data.economie.gouv.fr]({series_report['source_url']}).
+        - API : {series_report.get('source_api_endpoint', 'non renseignée')}.
+        - Dernière récupération (UTC) : {series_report.get('data_retrieved_at_utc', 'non renseignée')}.
         - Licence : {series_report['license']}.
         - Séries hebdomadaires : {series_report['week_count']} semaines
           complètes, du {series_report['first_included_week_monday']} au
@@ -453,6 +471,39 @@ def main() -> None:
         page_icon="📊",
         layout="wide",
     )
+    if st.sidebar.button(
+        "Actualiser les données",
+        type="primary",
+        help=(
+            "Télécharge le jeu complet depuis l’API RappelConso, vérifie "
+            "les fiches et recalcule les séries et prévisions, sans LLM."
+        ),
+    ):
+        try:
+            with st.spinner(
+                "Récupération des données RappelConso et recalcul des "
+                "prévisions…"
+            ):
+                refresh_report = refresh_rappelconso_data(DATA_DIR)
+            read_csv_rows.clear()
+            read_json_report.clear()
+        except (
+            csv.Error,
+            OSError,
+            requests.RequestException,
+            RuntimeError,
+            ValueError,
+        ) as error:
+            st.sidebar.error(
+                "Actualisation échouée ; les données précédentes sont "
+                f"conservées : {error}"
+            )
+        else:
+            st.sidebar.success(
+                f"Jeu actualisé : {refresh_report['api_record_count']} fiches, "
+                f"{refresh_report['week_count']} semaines."
+            )
+
     view = st.sidebar.radio(
         "Navigation",
         (

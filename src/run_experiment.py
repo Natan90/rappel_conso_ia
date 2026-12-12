@@ -49,7 +49,7 @@ def main() -> None:
     parser.add_argument(
         "--evaluation",
         type=Path,
-        default=Path("data/evaluation_manual.csv"),
+        default=Path("data/evaluation/evaluation_manual.csv"),
     )
     parser.add_argument(
         "--output",

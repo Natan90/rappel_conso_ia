@@ -15,12 +15,12 @@ def main() -> None:
     parser.add_argument(
         "--evaluation",
         type=Path,
-        default=Path("data/evaluation_reduced_100_25.csv"),
+        default=Path("data/evaluation/evaluation_reduced_100_25.csv"),
     )
     parser.add_argument(
         "--lock",
         type=Path,
-        default=Path("data/evaluation_reduced_100_25_test.lock.json"),
+        default=Path("data/evaluation/evaluation_reduced_100_25_test.lock.json"),
     )
     parser.add_argument(
         "--output",

@@ -132,7 +132,11 @@ def write_weekly_counts_csv(
     output_path.parent.mkdir(parents=True, exist_ok=True)
     fieldnames = ["week_start", *CATEGORIES]
     with output_path.open("w", encoding="utf-8", newline="") as csv_file:
-        writer = csv.DictWriter(csv_file, fieldnames=fieldnames)
+        writer = csv.DictWriter(
+            csv_file,
+            fieldnames=fieldnames,
+            lineterminator="\n",
+        )
         writer.writeheader()
         for index, week in enumerate(series.weeks):
             writer.writerow(
@@ -488,7 +492,11 @@ def write_future_forecast_csv(
     output_path.parent.mkdir(parents=True, exist_ok=True)
     fieldnames = ["week_start", *CATEGORIES]
     with output_path.open("w", encoding="utf-8", newline="") as csv_file:
-        writer = csv.DictWriter(csv_file, fieldnames=fieldnames)
+        writer = csv.DictWriter(
+            csv_file,
+            fieldnames=fieldnames,
+            lineterminator="\n",
+        )
         writer.writeheader()
         for index, week in enumerate(forecast.weeks):
             writer.writerow(

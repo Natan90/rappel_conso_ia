@@ -3,8 +3,8 @@
   "split": "test",
   "case_count": 25,
   "locked_at": "2026-12-09",
-  "source_file": "data/evaluation_manual.csv",
-  "source_test_lock": "data/evaluation_test.lock.json",
+  "source_file": "data/evaluation/evaluation_manual.csv",
+  "source_test_lock": "data/evaluation/evaluation_test.lock.json",
   "selection": "Deterministic stratified sample by official_categories from the locked 150-case test set.",
   "seed": 2027,
   "ids": [

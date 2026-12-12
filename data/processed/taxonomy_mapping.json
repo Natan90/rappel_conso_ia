@@ -583,6 +583,9 @@
     "clostridium botulinum (agent responsable du botulisme)|autre risque": [
       "contamination_microbiologique"
     ],
+    "clostridium botulinum (agent responsable du botulisme)|autres contaminants biologiques": [
+      "contamination_microbiologique"
+    ],
     "clostridium botulinum (agent responsable du botulisme)|clostridium perfringens": [
       "contamination_microbiologique"
     ],
@@ -1209,7 +1212,7 @@
     ]
   },
   "category_distinct_value_counts": {
-    "contamination_microbiologique": 98,
+    "contamination_microbiologique": 99,
     "allergene_non_declare": 12,
     "corps_etranger": 15,
     "contaminant_chimique": 123,

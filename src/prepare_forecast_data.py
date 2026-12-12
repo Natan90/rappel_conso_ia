@@ -19,17 +19,17 @@ def main() -> None:
     parser.add_argument(
         "--input",
         type=Path,
-        default=Path("data/rappelconso-v2-gtin-espaces.csv"),
+        default=Path("data/source/rappelconso-v2-gtin-espaces.csv"),
     )
     parser.add_argument(
         "--output",
         type=Path,
-        default=Path("data/weekly_category_counts.csv"),
+        default=Path("data/processed/weekly_category_counts.csv"),
     )
     parser.add_argument(
         "--report",
         type=Path,
-        default=Path("data/weekly_category_counts_report.json"),
+        default=Path("data/processed/weekly_category_counts_report.json"),
     )
     args = parser.parse_args()
 
