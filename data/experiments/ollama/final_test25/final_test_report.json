@@ -239,7 +239,7 @@
       }
     }
   },
-  "annotation_provenance": "Test labels were pre-annotated with heuristics and then reviewed by the user; they are not independent blind labels.",
+  "annotation_provenance": "Les étiquettes du jeu de test ont été préannotées à partir d’heuristiques puis relues par l’utilisateur ; elles ne constituent pas des étiquettes aveugles indépendantes.",
   "invalid_predictions_counted_as_empty_categories": true,
   "errors": [],
   "detail_file": "data/experiments/ollama/final_test25/final_test_few_shot.csv"
