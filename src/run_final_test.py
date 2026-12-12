@@ -47,12 +47,6 @@ def main() -> None:
     )
     args = parser.parse_args()
 
-    provider = os.getenv("LLM_PROVIDER", "gemini").lower()
-    if provider == "gemini" and not os.getenv("GEMINI_API_KEY"):
-        parser.error(
-            "GEMINI_API_KEY is missing from this terminal environment."
-        )
-
     result = run_final_test_evaluation(
         args.evaluation,
         args.lock,

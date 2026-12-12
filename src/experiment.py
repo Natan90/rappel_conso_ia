@@ -7,7 +7,6 @@ from pathlib import Path
 from typing import Dict, List, Optional, Sequence
 
 from src.classifier import (
-    DEFAULT_GEMINI_MODEL,
     DEFAULT_OLLAMA_MODEL,
     LLMClassification,
     LLMRequestError,
@@ -169,11 +168,8 @@ def run_prompt_experiment(
         ("zero_shot", None),
         ("few_shot", FEW_SHOT_EXAMPLES),
     )
-    provider = os.getenv("LLM_PROVIDER", "gemini").lower()
-    if provider == "ollama":
-        model = os.getenv("OLLAMA_MODEL", DEFAULT_OLLAMA_MODEL)
-    else:
-        model = os.getenv("GEMINI_MODEL", DEFAULT_GEMINI_MODEL)
+    provider = "ollama"
+    model = os.getenv("OLLAMA_MODEL", DEFAULT_OLLAMA_MODEL)
 
     results: Dict[str, object] = {
         "case_count": len(rows),
@@ -411,11 +407,8 @@ def run_final_test_evaluation(
     if any(not row.get("motif_rappel", "").strip() for row in rows):
         raise ValueError("Locked test rows must have non-empty motifs")
 
-    provider = os.getenv("LLM_PROVIDER", "gemini").lower()
-    if provider == "ollama":
-        model = os.getenv("OLLAMA_MODEL", DEFAULT_OLLAMA_MODEL)
-    else:
-        model = os.getenv("GEMINI_MODEL", DEFAULT_GEMINI_MODEL)
+    provider = "ollama"
+    model = os.getenv("OLLAMA_MODEL", DEFAULT_OLLAMA_MODEL)
 
     output_dir.mkdir(parents=True, exist_ok=True)
     metadata = {

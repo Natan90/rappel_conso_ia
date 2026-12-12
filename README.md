@@ -62,10 +62,6 @@ est conservé avec son erreur et n'empêche pas les autres cas de s'exécuter.
 Pour retenter explicitement les réponses invalides en cache, ajouter
 `--retry-invalid`.
 
-Pour utiliser Gemini uniquement lors d'essais privés, consulter le
-[guide Gemini](rapports/guide_gemini_prive.md). L'offre gratuite ne doit pas
-être branchée sur une application mise à disposition d'utilisateurs dans l'EEE.
-
 ## Données
 
 La source principale est le jeu RappelConso publié sur
@@ -167,6 +163,18 @@ write_json_report(risk_mapping, Path("data/taxonomy_mapping.json"))
 PY
 ```
 
-## Sécurité des clés
+## Ollama local
 
-Toute clé d'API utilisée ultérieurement devra être lue dans une variable d'environnement ou dans un fichier `.env`. Le dépôt ne doit jamais contenir de clé réelle.
+Le projet utilise exclusivement Ollama en local. Aucun secret ou clé d'API n'est nécessaire. Le modèle peut être choisi avec `OLLAMA_MODEL` ; la valeur locale par défaut est `llama3.2:3b`.
+
+```bash
+OLLAMA_MODEL=llama3.2:3b python -m src.run_experiment --evaluation data/evaluation_reduced_100_25.csv --limit 5
+```
+
+Ollama doit être démarré avec le modèle installé avant les expériences :
+
+```bash
+ollama run llama3.2:3b
+```
+
+La troisième commande nécessite qu'Ollama soit démarré et que le modèle demandé soit installé. Pour les sorties finales, les limites et les jeux verrouillés décrits dans les rapports doivent être conservés afin de ne pas mélanger développement et test.

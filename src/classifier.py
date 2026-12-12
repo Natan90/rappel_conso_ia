@@ -10,10 +10,7 @@ from requests import exceptions as requests_exceptions
 from src.taxonomy import CATEGORIES
 
 
-DEFAULT_PROVIDER = "gemini"
-DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite"
 DEFAULT_OLLAMA_MODEL = "llama3.2:3b"
-DEFAULT_GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models"
 DEFAULT_OLLAMA_URL = "http://127.0.0.1:11434/api/chat"
 MAX_ATTEMPTS = 5
 
@@ -80,51 +77,6 @@ def build_prompt(
 
     messages.append({"role": "user", "content": motif})
     return messages
-
-
-def _gemini_payload(
-    motif: str,
-    examples: Optional[Sequence[Dict[str, str]]],
-) -> Dict[str, object]:
-    messages = build_prompt(motif, examples)
-    system_instruction = messages[0]["content"]
-    contents = []
-    for message in messages[1:]:
-        contents.append(
-            {
-                "role": (
-                    "model"
-                    if message["role"] == "assistant"
-                    else "user"
-                ),
-                "parts": [{"text": message["content"]}],
-            }
-        )
-
-    return {
-        "systemInstruction": {
-            "parts": [{"text": system_instruction}],
-        },
-        "contents": contents,
-        "generationConfig": {
-            "temperature": 0,
-            "responseMimeType": "application/json",
-            "responseSchema": {
-                "type": "OBJECT",
-                "properties": {
-                    "categories": {
-                        "type": "ARRAY",
-                        "items": {
-                            "type": "STRING",
-                            "enum": list(CATEGORIES),
-                        },
-                    },
-                    "ambiguous": {"type": "BOOLEAN"},
-                },
-                "required": ["categories", "ambiguous"],
-            },
-        },
-    }
 
 
 def parse_llm_response(raw_response: str) -> LLMClassification:
@@ -203,43 +155,20 @@ def classify_motif(
     if max_attempts <= 0:
         raise ValueError("max_attempts must be greater than zero")
 
-    selected_provider = (
-        provider or os.getenv("LLM_PROVIDER", DEFAULT_PROVIDER)
-    ).lower()
-    if selected_provider == "gemini":
-        api_key = os.getenv("GEMINI_API_KEY")
-        if not api_key:
-            raise RuntimeError(
-                "GEMINI_API_KEY is not set. See "
-                "rapports/guide_gemini_prive.md."
-            )
-        selected_model = (
-            model
-            or os.getenv("GEMINI_MODEL", DEFAULT_GEMINI_MODEL)
-        )
-        endpoint = (
-            url or DEFAULT_GEMINI_URL
-        ) + f"/{selected_model}:generateContent"
-        request_headers = {"x-goog-api-key": api_key}
-        request_payload = _gemini_payload(motif, examples)
-    elif selected_provider == "ollama":
-        selected_model = (
-            model
-            or os.getenv("OLLAMA_MODEL", DEFAULT_OLLAMA_MODEL)
-        )
-        endpoint = url or DEFAULT_OLLAMA_URL
-        request_headers = {}
-        request_payload = {
-            "model": selected_model,
-            "stream": False,
-            "format": "json",
-            "options": {"temperature": 0},
-            "messages": build_prompt(motif, examples),
-        }
-    else:
-        raise ValueError(
-            f"Unsupported LLM_PROVIDER: {selected_provider}"
-        )
+    selected_provider = "ollama"
+    if provider is not None and provider.lower() != "ollama":
+        raise ValueError("Only the local Ollama provider is supported")
+
+    selected_model = model or os.getenv("OLLAMA_MODEL", DEFAULT_OLLAMA_MODEL)
+    endpoint = url or DEFAULT_OLLAMA_URL
+    request_headers = {}
+    request_payload = {
+        "model": selected_model,
+        "stream": False,
+        "format": "json",
+        "options": {"temperature": 0},
+        "messages": build_prompt(motif, examples),
+    }
 
     last_error: Optional[str] = None
     for attempt in range(max_attempts):
@@ -266,12 +195,7 @@ def classify_motif(
                 continue
             response.raise_for_status()
             payload = response.json()
-            if selected_provider == "gemini":
-                raw_response = payload["candidates"][0]["content"][
-                    "parts"
-                ][0]["text"]
-            else:
-                raw_response = payload["message"]["content"]
+            raw_response = payload["message"]["content"]
             return parse_llm_response(raw_response)
         except (
             requests_exceptions.Timeout,

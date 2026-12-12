@@ -1,9 +1,6 @@
 import argparse
-import os
 from pathlib import Path
-from typing import Dict
 
-from src.classifier import DEFAULT_GEMINI_MODEL
 from src.experiment import run_prompt_experiment
 
 
@@ -57,15 +54,9 @@ def main() -> None:
     parser.add_argument(
         "--output",
         type=Path,
-        default=Path("data/experiments/gemini/pilot20"),
+        default=Path("data/experiments/ollama/development100"),
     )
     args = parser.parse_args()
-
-    provider = os.getenv("LLM_PROVIDER", "gemini").lower()
-    if provider == "gemini" and not os.getenv("GEMINI_API_KEY"):
-        parser.error(
-            "GEMINI_API_KEY is missing from this terminal environment."
-        )
 
     result = run_prompt_experiment(
         args.evaluation,
