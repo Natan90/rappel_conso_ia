@@ -73,11 +73,3 @@ OLLAMA_MODEL=llama3.2:3b .venv/bin/python -m src.run_experiment \
   --limit 5 \
   --output data/experiments/ollama/development100
 ```
-
-Le jeu test est distinct et verrouillé ; ne l’utilise pas pour régler le prompt.
-
-## Vérifications
-
-```bash
-.venv/bin/python -m unittest discover -s tests -v
-```
